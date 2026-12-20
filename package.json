@@ -1,10 +1,11 @@
 {
   "name": "orm-flooring-website",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Sitio web de ORM Flooring & Services LLC (ormflooring.com)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node build.js",
+    "dev": "node build.js --watch & node scripts/serve.js",
+    "serve": "node scripts/serve.js"
   },
   "repository": {
     "type": "git",
@@ -20,5 +21,8 @@
   "homepage": "https://github.com/rickenofficial/orm-flooring-website#readme",
   "dependencies": {
     "stripe": "^22.1.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

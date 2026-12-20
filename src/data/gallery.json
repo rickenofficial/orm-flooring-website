@@ -1,0 +1,86 @@
+[
+  {
+    "file": "01-lvp-kitchen-living-area.jpg",
+    "category": "lvp",
+    "label": "LVP — Kitchen & Living Area",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "file": "02-lvp-charcoal-gray-full-room.jpg",
+    "category": "lvp",
+    "label": "LVP — Charcoal Gray Full Room",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "file": "03-lvp-open-floor-plan.jpg",
+    "category": "lvp",
+    "label": "LVP — Open Floor Plan",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "file": "04-lvp-entryway-hallway.jpg",
+    "category": "lvp",
+    "label": "LVP — Entryway & Hallway",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "file": "05-hardwood-red-oak-bedroom.jpg",
+    "category": "hardwood",
+    "label": "Hardwood Red Oak — Bedroom",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "06-hardwood-room-installation.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Room Installation",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "07-hardwood-bedroom-finish.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Bedroom Finish",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "08-hardwood-accent-wall-room.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Accent Wall Room",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "09-hardwood-accent-wall-detail.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Accent Wall Detail",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "10-hardwood-sanding-refinish.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Sanding & Refinish",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "11-hardwood-hallway-doorways.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Hallway & Doorways",
+    "width": 337,
+    "height": 600
+  },
+  {
+    "file": "12-hardwood-multi-room-project.jpg",
+    "category": "hardwood",
+    "label": "Hardwood — Multi-room Project",
+    "width": 337,
+    "height": 600
+  }
+]

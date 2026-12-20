@@ -1,0 +1,44 @@
+/* ─── GALLERY ─── */
+.filter-bar{padding:2rem 3rem;display:flex;gap:0.6rem;align-items:center;border-bottom:1px solid rgba(0,0,0,0.06);flex-wrap:wrap}
+.filter-label{font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gray);margin-right:0.5rem}
+.filter-btn{min-height:44px;padding:0.6rem 1.2rem;font-size:0.75rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;border:1px solid rgba(0,0,0,0.15);background:transparent;color:var(--black);cursor:pointer;transition:all 0.2s;font-family:var(--font-sans)}
+.filter-btn:hover{border-color:var(--gold);color:var(--gold-text)}
+.filter-btn.active{background:var(--black);color:var(--white);border-color:var(--black)}
+.gallery-section{padding:3rem}
+.gallery-count{font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gray);margin-bottom:2rem}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.gallery-item{position:relative;overflow:hidden;cursor:pointer;background:var(--cream);border:0;padding:0;font:inherit;text-align:left;display:block;width:100%}
+.gallery-item img{width:100%;height:280px;object-fit:cover;display:block;transition:transform 0.5s ease}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,0.75) 0%,transparent 55%);opacity:0;transition:opacity 0.3s;display:flex;align-items:flex-end;padding:1.2rem}
+.gallery-item:hover .gallery-overlay,.gallery-item:focus-visible .gallery-overlay{opacity:1}
+.gallery-item[hidden]{display:none}
+.gallery-label{font-size:0.78rem;color:var(--white);letter-spacing:0.06em;line-height:1.4}
+.gallery-cat-tag{display:inline-block;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;background:var(--gold);color:var(--black);padding:0.2rem 0.5rem;margin-bottom:0.4rem}
+.lightbox{position:fixed;inset:0;background:rgba(10,10,10,0.96);z-index:999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity 0.3s}
+.lightbox.open{opacity:1;pointer-events:all}
+.lightbox img{max-width:88vw;max-height:82vh;object-fit:contain;display:block}
+.lightbox-close{position:absolute;top:1.5rem;right:2rem;font-size:1.8rem;color:var(--white);cursor:pointer;background:none;border:none;opacity:0.7;transition:opacity 0.2s;line-height:1}
+.lightbox-close:hover{opacity:1}
+.lightbox-caption{position:absolute;bottom:1.8rem;left:50%;transform:translateX(-50%);font-size:0.78rem;color:rgba(255,255,255,0.55);letter-spacing:0.06em;white-space:nowrap}
+.lightbox-prev,.lightbox-next{position:absolute;top:50%;transform:translateY(-50%);background:none;border:1px solid rgba(255,255,255,0.2);color:var(--white);font-size:1.2rem;width:44px;height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s}
+.lightbox-prev{left:1.5rem}.lightbox-next{right:1.5rem}
+.lightbox-prev:hover,.lightbox-next:hover{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.cta-strip{background:var(--dark);padding:4rem 3rem;text-align:center}
+.cta-strip h2{font-family:var(--font-serif);font-size:2.2rem;font-weight:300;color:var(--white);margin-bottom:0.6rem}
+.cta-strip p{font-size:0.85rem;color:var(--gray-on-dark);margin-bottom:1.8rem}
+.cta-strip a{background:var(--gold);color:var(--black);padding:0.85rem 2rem;font-size:0.82rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;display:inline-block;margin:0 0.4rem;transition:background 0.2s}
+.cta-strip a:hover{background:var(--gold-light)}
+.cta-strip a.outline{background:transparent;border:1px solid rgba(255,255,255,0.2);color:var(--white)}
+.cta-strip a.outline:hover{border-color:var(--gold);color:var(--gold)}
+
+@media (max-width: 900px) {
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:1rem}
+  .filter-bar,.gallery-section,.cta-strip{padding:1.5rem}
+  .lightbox-prev{left:0.5rem}.lightbox-next{right:0.5rem}
+}
+
+@media (max-width: 600px) {
+  .gallery-grid{grid-template-columns:1fr}
+}
+.lightbox[hidden]{display:none}

@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "homeTitle": "ORM Flooring & Services LLC | Instalación de pisos de madera, LVP y laminado en Utah",
+    "homeDescription": "Contratista de pisos con licencia y seguro en Utah. Instalación y refinishing de madera, LVP/LVT, laminado y alfombra para casas y negocios. Estimados gratis. Llama al (385) 955-7472."
+  },
+  "a11y": { "skip": "Ir al contenido", "menu": "Menú", "language": "Idioma", "home": "ORM Flooring & Services LLC — Inicio", "quickContact": "Contacto rápido" },
+  "top": { "left": "Licenciados y asegurados · Estimados gratis · Hablamos español" },
+  "nav": { "services": "Servicios", "gallery": "Trabajos", "reviews": "Reseñas", "faq": "Preguntas", "contact": "Contacto", "payments": "Pagos", "estimate": "Estimado gratis" },
+  "cta": { "estimate": "Pide tu estimado gratis", "call": "Llamar", "callNow": "Llamar ahora", "online": "Pedir estimado en línea" },
+  "footer": {
+    "about": "Contratista de pisos con licencia y seguro en Utah. Residencial y comercial.",
+    "services": "Servicios", "contact": "Contacto",
+    "hardwood": "Instalación de madera", "lvp": "Instalación de LVP / LVT", "laminate": "Instalación de laminado", "carpet": "Instalación de alfombra",
+    "area": "Utah · Servimos en todo el estado", "legal": "Licenciados y asegurados · Utah"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Contratista de pisos en Utah",
+      "title": "Pisos hermosos, <em>bien instalados.</em>",
+      "sub": "Instalación de madera, LVP, laminado y alfombra para casas y negocios en Utah — con precios honestos, trabajo limpio y un equipo que cuida tu casa como si fuera la suya.",
+      "rating": "5.0 en Google", "licensed": "Licenciados y asegurados", "spanish": "Hablamos español",
+      "cap": "Madera · Utah",
+      "alt1": "Piso de madera red oak en un cuarto con pared de acento de madera",
+      "alt2": "Piso de madera terminado en un cuarto vacío",
+      "alt3": "Piso de vinil de lujo gris en cocina y sala"
+    },
+    "services": {
+      "eyebrow": "Lo que hacemos", "title": "Servicios de pisos",
+      "lead": "Desde un cuarto hasta una casa completa o un local comercial — nos encargamos de todo, desde la preparación hasta el último zócalo.",
+      "hardwood": "Madera (Hardwood)", "hardwoodText": "Instalación de madera sólida y de ingeniería, además de lijado y refinishing para renovar pisos existentes.",
+      "lvpText": "Vinil de lujo en tablón y loseta, a prueba de agua — resistente, ideal con mascotas, cocinas y sótanos.",
+      "laminate": "Laminado", "laminateText": "El look de madera o piedra a un precio accesible, con una superficie resistente a rayones.",
+      "carpet": "Alfombra", "carpetText": "Alfombra suave y cómoda para cuartos, salas, escaleras y espacios comerciales.",
+      "price": "Cotizar →"
+    },
+    "work": {
+      "eyebrow": "Proyectos recientes", "title": "Pisos reales, casas reales en Utah", "cta": "Ver toda la galería",
+      "c1": "Pasillo en madera", "c2": "LVP — cuarto completo", "c3": "Madera — cuarto con pared de acento", "c4": "LVP — concepto abierto"
+    },
+    "process": {
+      "eyebrow": "Cómo trabajamos", "title": "Fácil de principio a fin",
+      "s1": "Estimado gratis", "s1Text": "Pídelo en línea, por teléfono o WhatsApp. Vemos tu espacio y te damos un precio claro — sin presión y sin cargos escondidos.",
+      "s2": "Escoge tu piso", "s2Text": "Te ayudamos a comparar madera, LVP, laminado o alfombra según tu presupuesto y tu estilo de vida.",
+      "s3": "Instalación profesional", "s3Text": "Nuestro equipo prepara el subpiso, instala con cuidado y deja todo limpio.",
+      "s4": "Revisión final", "s4Text": "Revisamos el piso terminado contigo y nos aseguramos de que quedes 100% satisfecho."
+    },
+    "why": {
+      "eyebrow": "Por qué ORM", "title": "Artesanos que cuidan cada pie cuadrado",
+      "lead": "Somos una empresa local de pisos. Quien te da el estimado es quien responde por el trabajo.",
+      "c1": "Licenciados y asegurados", "c1Text": "Contratista con licencia en Utah, asegurado en cada trabajo.",
+      "c2": "Estimados gratis y honestos", "c2Text": "Precios claros desde el principio — sin sorpresas al final.",
+      "c3": "Residencial y comercial", "c3Text": "Desde un cuarto hasta proyectos completos.",
+      "c4": "Inglés y español", "c4Text": "Comunícate en el idioma que prefieras."
+    },
+    "reviews": {
+      "eyebrow": "Lo que dicen nuestros clientes", "title": "5 estrellas en Google",
+      "googleText": "¿Te gustó tu piso nuevo? Una reseña en Google ayuda a otras familias en Utah a encontrarnos.",
+      "all": "Ver todas las reseñas"
+    },
+    "areas": { "eyebrow": "Área de servicio", "title": "Servimos en todo Utah", "more": "+ más" },
+    "faq": {
+      "eyebrow": "Preguntas", "title": "Preguntas frecuentes",
+      "q1": "¿El estimado de verdad es gratis?", "a1": "Sí. El estimado es gratis y sin compromiso. Pídelo en línea, llama al (385) 955-7472 o escríbenos por WhatsApp.",
+      "q2": "¿Qué tipos de piso instalan?", "a2": "Madera sólida y de ingeniería, vinil de lujo en tablón y loseta (LVP/LVT), laminado y alfombra. También lijamos y renovamos madera existente.",
+      "q3": "¿Trabajan en casas y negocios?", "a3": "En ambos — proyectos residenciales de cualquier tamaño y espacios comerciales.",
+      "q4": "¿Tienen licencia y seguro?", "a4": "Sí. ORM Flooring & Services LLC es un contratista con licencia y seguro en Utah.",
+      "q5": "¿Hablan español?", "a5": "¡Sí! Nuestro equipo habla inglés y español, así que puedes hacer todo en el idioma que prefieras."
+    },
+    "cta": { "title": "¿Listo para tus pisos nuevos?", "text": "Pide hoy tu estimado gratis y sin compromiso." }
+  }
+}

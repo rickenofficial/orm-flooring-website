@@ -1,0 +1,48 @@
+/* ─── PAYMENTS ─── */
+.trust-bar{background:var(--cream);padding:1.2rem 3rem;display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;border-bottom:1px solid rgba(0,0,0,0.06)}
+.trust-item{display:flex;align-items:center;gap:0.5rem;font-size:0.75rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--gray)}
+.payment-wrap{max-width:640px;margin:0 auto;padding:4rem 2rem 6rem}
+.tabs{display:grid;grid-template-columns:1fr 1fr;margin-bottom:2.5rem;border:1px solid rgba(0,0,0,0.1)}
+.tab-btn{padding:1rem;font-family:var(--font-sans);font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;background:transparent;border:none;cursor:pointer;color:var(--gray);transition:all 0.2s;border-right:1px solid rgba(0,0,0,0.1)}
+.tab-btn:last-child{border-right:none}
+.tab-btn.active{background:var(--black);color:var(--white)}
+.tab-btn .tab-icon{display:block;font-size:1.2rem;margin-bottom:0.3rem}
+.panel{display:none}
+.panel.active{display:block}
+.panel-title{font-family:var(--font-serif);font-size:1.6rem;font-weight:300;margin-bottom:0.4rem}
+.panel-desc{font-size:0.82rem;color:var(--gray);margin-bottom:2rem;line-height:1.6}
+.amount-breakdown{background:var(--cream);padding:1.5rem;margin-bottom:1.5rem;display:none}
+.amount-breakdown.visible{display:block}
+.breakdown-row{display:flex;justify-content:space-between;align-items:center;padding:0.4rem 0;font-size:0.85rem}
+.breakdown-row:not(:last-child){border-bottom:1px solid rgba(0,0,0,0.06)}
+.breakdown-row.total{font-weight:500;padding-top:0.8rem;margin-top:0.4rem;border-top:2px solid rgba(0,0,0,0.1)!important;font-size:1rem}
+.breakdown-label{color:var(--gray)}
+.breakdown-val{color:var(--black);font-weight:500}
+.breakdown-val.highlight{color:var(--gold-text);font-size:1.1rem}
+.deposit-badge{display:inline-block;background:var(--gold);color:var(--black);font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0.6rem;margin-left:0.5rem;font-weight:600}
+.card-section{margin-bottom:1.5rem}
+.card-section label{display:block;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray);margin-bottom:0.5rem;font-weight:500}
+#card-element,#card-element-balance{padding:0.9rem 1rem;border:1px solid rgba(0,0,0,0.12);background:var(--white);transition:border-color 0.2s}
+.pay-btn{width:100%;padding:1.1rem;background:var(--black);color:var(--white);font-family:var(--font-sans);font-size:0.85rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;border:none;cursor:pointer;transition:background 0.2s;margin-top:0.5rem;display:flex;align-items:center;justify-content:center;gap:0.6rem}
+.pay-btn:hover{background:var(--gold);color:var(--black)}
+.pay-btn:disabled{opacity:0.5;cursor:not-allowed}
+.spinner{width:16px;height:16px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.7s linear infinite;display:none}
+.success-box{text-align:center;padding:3rem 2rem;background:rgba(39,174,96,0.05);border:1px solid rgba(39,174,96,0.2);display:none}
+.success-box.visible{display:block}
+.success-icon{font-size:3rem;margin-bottom:1rem}
+.success-box h3{font-family:var(--font-serif);font-size:1.8rem;font-weight:300;margin-bottom:0.6rem;color:var(--green)}
+.success-box p{font-size:0.85rem;color:var(--gray);line-height:1.7}
+.success-box .success-amount{font-size:2rem;font-weight:600;color:var(--black);margin:1rem 0}
+.pay-note{font-size:0.72rem;color:var(--gray);text-align:center;margin-top:1rem;line-height:1.6}
+.pay-note a{color:var(--gold-text);text-decoration:none}
+.section-divider{height:1px;background:rgba(0,0,0,0.08);margin:2rem 0}
+.square-divider{text-align:center;margin:1.5rem 0;position:relative}
+.square-divider::before{content:"";position:absolute;top:50%;left:0;right:0;height:1px;background:rgba(0,0,0,0.1)}
+.square-divider span{background:var(--white);padding:0 1rem;font-size:0.72rem;color:var(--gray);letter-spacing:0.08em;text-transform:uppercase;position:relative}
+.square-btn{width:100%;padding:1rem;background:#006aff;color:var(--white);font-family:var(--font-sans);font-size:0.85rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;border:none;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:0.6rem;transition:background 0.2s}
+.square-btn:hover{background:#0052cc}
+
+@media (max-width: 900px) {
+  .trust-bar{gap:1.5rem;padding:1rem 1.5rem}
+  .payment-wrap{padding:2.5rem 1.2rem 4rem}
+}

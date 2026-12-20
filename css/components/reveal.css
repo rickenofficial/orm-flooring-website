@@ -1,0 +1,5 @@
+/* ─── REVEAL ON SCROLL ───
+   Solo se oculta si JS está activo (clase .js en <html>).
+   Sin JS o si algo falla, el contenido SIEMPRE se ve. */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }

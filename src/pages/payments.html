@@ -1,0 +1,89 @@
+---
+title: Payments — ORM Flooring &amp; Services LLC
+description: Pay your flooring deposit or final balance securely online.
+nav: payments
+scripts: ["js/pages/payments.js"]
+headExtra: <script src="https://js.stripe.com/v3/"></script>
+---
+<div class="page-header" style="grid-template-columns:1fr;text-align:center">
+  <div class="page-header-left" style="max-width:600px;margin:0 auto">
+    <p class="page-eyebrow">Secure Payments</p>
+    <h1 class="page-title">Pay your <em>invoice</em></h1>
+    <p class="page-desc" style="margin:0 auto">Deposits &amp; final balances — powered by Stripe &amp; Square</p>
+  </div>
+</div>
+<div class="trust-bar">
+  <div class="trust-item"><span>🔒</span> SSL Encrypted</div>
+  <div class="trust-item"><span>💳</span> Stripe Secured</div>
+  <div class="trust-item"><span>✅</span> Licensed &amp; Insured</div>
+  <div class="trust-item"><span>🇺🇸</span> Utah Based</div>
+</div>
+<div class="payment-wrap">
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="deposit"><span class="tab-icon">📋</span>50% Deposit</button>
+    <button class="tab-btn" data-tab="balance"><span class="tab-icon">✅</span>Final Balance</button>
+  </div>
+  <div class="panel active" id="panel-deposit">
+    <h2 class="panel-title">Pay Your Deposit</h2>
+    <p class="panel-desc">A 50% deposit is required before work begins. Enter the total project amount and we'll calculate your deposit automatically.</p>
+    <div id="deposit-success" class="success-box">
+      <div class="success-icon">🎉</div>
+      <h3>Deposit Received!</h3>
+      <div class="success-amount" id="deposit-success-amount"></div>
+      <p>Thank you! Your deposit has been processed.<br>We'll confirm your start date shortly.<br><br>Questions? <a href="tel:+13859557472">(385) 955-7472</a></p>
+    </div>
+    <div id="deposit-form-wrap">
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" id="dep-fname" placeholder="John" required></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" id="dep-lname" placeholder="Smith" required></div>
+      </div>
+      <div class="form-group"><label>Email *</label><input type="email" id="dep-email" placeholder="john@email.com" required></div>
+      <div class="form-group"><label>Project / Invoice Reference</label><input type="text" id="dep-ref" placeholder="e.g. ORM-2026-001 or your address"></div>
+      <div class="section-divider"></div>
+      <div class="form-group"><label>Total Project Amount ($) *</label><input type="number" id="dep-total" placeholder="e.g. 3500" min="100" step="0.01"></div>
+      <div class="amount-breakdown" id="dep-breakdown">
+        <div class="breakdown-row"><span class="breakdown-label">Total Project</span><span class="breakdown-val" id="bd-total">—</span></div>
+        <div class="breakdown-row"><span class="breakdown-label">Deposit Due Today <span class="deposit-badge">50%</span></span><span class="breakdown-val highlight" id="bd-deposit">—</span></div>
+        <div class="breakdown-row"><span class="breakdown-label">Remaining Balance</span><span class="breakdown-val" id="bd-remaining">—</span></div>
+        <div class="breakdown-row total"><span class="breakdown-label">You Pay Now</span><span class="breakdown-val highlight" id="bd-now">—</span></div>
+      </div>
+      <div id="payment-request-btn-deposit" style="margin-bottom:1rem"></div>
+      <div class="section-divider"></div>
+      <div class="card-section"><label>Card Details</label><div id="card-element"></div><div id="card-errors"></div></div>
+      <button class="pay-btn" id="dep-pay-btn" disabled><span class="spinner" id="dep-spinner"></span><span id="dep-btn-label">Enter amount above to continue</span></button>
+      <div class="square-divider"><span>or pay with</span></div>
+      <a href="https://square.link/u/yN2C04rA" target="_blank" class="square-btn">⬛ Pay with Square</a>
+      <p class="pay-note">🔒 Secured by <a href="https://stripe.com" target="_blank">Stripe</a> &amp; Square. We never store your card info.</p>
+    </div>
+  </div>
+  <div class="panel" id="panel-balance">
+    <h2 class="panel-title">Pay Final Balance</h2>
+    <p class="panel-desc">Your project is complete — thank you! Pay your remaining balance below.</p>
+    <div id="balance-success" class="success-box">
+      <div class="success-icon">🏠</div>
+      <h3>Payment Complete!</h3>
+      <div class="success-amount" id="balance-success-amount"></div>
+      <p>Thank you for trusting ORM Flooring!<br>We'd love a review on <a href="https://g.page/r/CYIkAqB52h_oEAI/review" target="_blank">Google</a> 🙏<br><br><a href="tel:+13859557472">(385) 955-7472</a></p>
+    </div>
+    <div id="balance-form-wrap">
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" id="bal-fname" placeholder="John" required></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" id="bal-lname" placeholder="Smith" required></div>
+      </div>
+      <div class="form-group"><label>Email *</label><input type="email" id="bal-email" placeholder="john@email.com" required></div>
+      <div class="form-group"><label>Project / Invoice Reference</label><input type="text" id="bal-ref" placeholder="e.g. ORM-2026-001"></div>
+      <div class="section-divider"></div>
+      <div class="form-group"><label>Balance Amount ($) *</label><input type="number" id="bal-amount" placeholder="e.g. 1750" min="1" step="0.01"></div>
+      <div class="amount-breakdown" id="bal-breakdown">
+        <div class="breakdown-row total"><span class="breakdown-label">Final Balance Due</span><span class="breakdown-val highlight" id="bal-display">—</span></div>
+      </div>
+      <div id="payment-request-btn-balance" style="margin-bottom:1rem"></div>
+      <div class="section-divider"></div>
+      <div class="card-section"><label>Card Details</label><div id="card-element-balance"></div><div id="card-errors-balance"></div></div>
+      <button class="pay-btn" id="bal-pay-btn" disabled><span class="spinner" id="bal-spinner"></span><span id="bal-btn-label">Enter amount above to continue</span></button>
+      <div class="square-divider"><span>or pay with</span></div>
+      <a href="https://square.link/u/yN2C04rA" target="_blank" class="square-btn">⬛ Pay with Square</a>
+      <p class="pay-note">🔒 Secured by <a href="https://stripe.com" target="_blank">Stripe</a> &amp; Square.</p>
+    </div>
+  </div>
+</div>

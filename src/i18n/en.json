@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "homeTitle": "ORM Flooring & Services LLC | Hardwood, LVP & Laminate Installation in Utah",
+    "homeDescription": "Licensed & insured flooring contractor in Utah. Hardwood installation & refinishing, LVP/LVT, laminate and carpet for homes and businesses. Free estimates. Hablamos español. Call (385) 955-7472."
+  },
+  "a11y": { "skip": "Skip to content", "menu": "Menu", "language": "Language", "home": "ORM Flooring & Services LLC — Home", "quickContact": "Quick contact" },
+  "top": { "left": "Licensed & insured · Free estimates · Hablamos español" },
+  "nav": { "services": "Services", "gallery": "Our Work", "reviews": "Reviews", "faq": "FAQ", "contact": "Contact", "payments": "Payments", "estimate": "Free Estimate" },
+  "cta": { "estimate": "Get my free estimate", "call": "Call", "callNow": "Call now", "online": "Request online estimate" },
+  "footer": {
+    "about": "Licensed & insured flooring contractor serving Utah. Residential & commercial.",
+    "services": "Services", "contact": "Contact",
+    "hardwood": "Hardwood installation", "lvp": "LVP / LVT installation", "laminate": "Laminate installation", "carpet": "Carpet installation",
+    "area": "Utah · Serving statewide", "legal": "Licensed & insured · Utah"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Utah flooring contractor",
+      "title": "Beautiful floors, <em>installed right.</em>",
+      "sub": "Hardwood, LVP, laminate and carpet installation for Utah homes and businesses — with honest pricing, clean job sites and a crew that treats your home like its own.",
+      "rating": "5.0 on Google", "licensed": "Licensed & insured", "spanish": "Hablamos español",
+      "cap": "Hardwood · Utah",
+      "alt1": "Red oak hardwood floor in a room with a reclaimed-wood accent wall",
+      "alt2": "Finished hardwood floor in an empty bedroom",
+      "alt3": "Gray luxury vinyl plank floor in a kitchen and living area"
+    },
+    "services": {
+      "eyebrow": "What we do", "title": "Flooring services",
+      "lead": "From a single bedroom to a full home or commercial space — we handle the install from prep to the last piece of trim.",
+      "hardwood": "Hardwood", "hardwoodText": "Solid and engineered hardwood installation, plus sanding and refinishing to bring existing floors back to life.",
+      "lvpText": "Waterproof luxury vinyl plank and tile — durable, pet-friendly and ideal for kitchens, basements and busy homes.",
+      "laminate": "Laminate", "laminateText": "The look of wood or stone at a budget-friendly price, with a tough, scratch-resistant surface.",
+      "carpet": "Carpet", "carpetText": "Soft, comfortable carpet for bedrooms, living rooms, stairs and commercial spaces.",
+      "price": "Get a price →"
+    },
+    "work": {
+      "eyebrow": "Recent projects", "title": "Real floors, real Utah homes", "cta": "See the full gallery",
+      "c1": "Hardwood hallway", "c2": "LVP — full room", "c3": "Hardwood — accent wall room", "c4": "LVP — open floor plan"
+    },
+    "process": {
+      "eyebrow": "How it works", "title": "Simple from start to finish",
+      "s1": "Free estimate", "s1Text": "Request online, call or WhatsApp. We look at your space and give you a clear price — no pressure, no hidden fees.",
+      "s2": "Pick your floor", "s2Text": "We help you compare hardwood, LVP, laminate or carpet for your budget and how you live.",
+      "s3": "Professional install", "s3Text": "Our crew preps the subfloor, installs with care and keeps the job site clean.",
+      "s4": "Final walkthrough", "s4Text": "We walk the finished floor with you and make sure you're 100% happy before we call it done."
+    },
+    "why": {
+      "eyebrow": "Why ORM", "title": "Craftsmen who care about every square foot",
+      "lead": "We're a local, hands-on flooring company. The people who give you the estimate are the people who stand behind the work.",
+      "c1": "Licensed & insured", "c1Text": "Utah-licensed contractor, insured on every job.",
+      "c2": "Free, honest estimates", "c2Text": "Clear pricing up front — no surprises at the end.",
+      "c3": "Residential & commercial", "c3Text": "From one room to full build-outs.",
+      "c4": "English & Spanish", "c4Text": "Hablamos español — communicate in the language you prefer."
+    },
+    "reviews": {
+      "eyebrow": "What clients say", "title": "Rated 5 stars on Google",
+      "googleText": "Happy with your new floors? A Google review helps other Utah families find us.",
+      "all": "Read all reviews"
+    },
+    "areas": { "eyebrow": "Service area", "title": "Serving Utah", "more": "+ more" },
+    "faq": {
+      "eyebrow": "Questions", "title": "Frequently asked",
+      "q1": "Is the estimate really free?", "a1": "Yes. Estimates are free and there's no obligation. Request one online, call (385) 955-7472 or send us a WhatsApp.",
+      "q2": "What types of flooring do you install?", "a2": "Solid and engineered hardwood, luxury vinyl plank and tile (LVP/LVT), laminate and carpet. We also sand and refinish existing hardwood.",
+      "q3": "Do you work on homes and businesses?", "a3": "Both — residential projects of any size and commercial spaces.",
+      "q4": "Are you licensed and insured?", "a4": "Yes. ORM Flooring & Services LLC is a licensed and insured Utah contractor.",
+      "q5": "Do you speak Spanish?", "a5": "Yes! Our team speaks English and Spanish, so you can handle everything in the language you prefer."
+    },
+    "cta": { "title": "Ready for new floors?", "text": "Get your free, no-obligation estimate today." }
+  }
+}

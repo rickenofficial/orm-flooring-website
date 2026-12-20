@@ -1,0 +1,44 @@
+---
+title: Gallery — ORM Flooring &amp; Services LLC
+description: See our flooring projects across Utah — LVP, hardwood installation and refinishing.
+nav: gallery
+scripts: ["js/pages/gallery.js"]
+---
+<div class="page-header">
+  <div class="page-header-left">
+    <p class="page-eyebrow">Our Work</p>
+    <h1 class="page-title">Floors we've <em>transformed</em></h1>
+  </div>
+  <div class="page-header-right">
+    <p class="page-desc">Real projects — real Utah homes and businesses.</p>
+  </div>
+</div>
+
+<div class="filter-bar" role="toolbar" aria-label="Filter projects">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+  <button class="filter-btn" type="button" data-filter="lvp" aria-pressed="false">LVP / Vinyl</button>
+  <button class="filter-btn" type="button" data-filter="hardwood" aria-pressed="false">Hardwood</button>
+</div>
+
+<section class="gallery-section" aria-label="Projects">
+  <p class="gallery-count" id="gallery-count" aria-live="polite">Showing {{galleryCount}} projects</p>
+  <div class="gallery-grid" id="gallery-grid">
+    {{galleryItems}}
+  </div>
+</section>
+
+<div class="cta-strip">
+  <h2>Like what you see?</h2>
+  <p>Licensed &amp; Insured — Serving all of Utah — Free Estimates</p>
+  <a href="/estimate.html">Get a free estimate</a>
+  <a class="outline" href="{{site.phoneHref}}">📞 {{site.phone}}</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project photo" hidden>
+  <button class="lightbox-close" id="lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lightbox-prev" id="lb-prev" type="button" aria-label="Previous photo">&#8592;</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lightbox-next" id="lb-next" type="button" aria-label="Next photo">&#8594;</button>
+  <div class="lightbox-caption" id="lb-caption"></div>
+</div>
