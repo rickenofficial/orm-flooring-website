@@ -1,0 +1,21 @@
+{
+  "meta": { "title": "Contact — ORM Flooring & Services LLC", "description": "Contact ORM Flooring. Call (385) 955-7472, message us on WhatsApp or request a free estimate online." },
+  "header": { "eyebrow": "Get In Touch", "title": "Let's talk about your <em>floors</em>", "desc": "Fill out the form and we'll get back to you within 24 hours. Free estimates always included." },
+  "info": {
+    "title": "Reach us directly", "phone": "Phone", "whatsappText": "Message us on WhatsApp", "email": "Email",
+    "area": "Service Area", "areaText": "All of Utah — we come to you",
+    "call": "Call (385) 955-7472", "chat": "Chat on WhatsApp", "sendEmail": "Send an Email"
+  },
+  "hours": { "title": "Business Hours", "weekdays": "Monday – Friday", "saturday": "Saturday", "sunday": "Sunday", "byAppt": "By appointment" },
+  "form": {
+    "title": "Request a Free Estimate", "sub": "Tell us about your project and we'll get back to you within 24 hours.",
+    "success": "Thank you! We'll contact you within 24 hours.", "error": "Something went wrong. Please call (385) 955-7472.",
+    "fname": "First Name *", "lname": "Last Name *", "phone": "Phone Number *", "email": "Email Address",
+    "city": "City / Location *", "cityPh": "St. George, Salt Lake City, Ogden...",
+    "service": "Service Needed", "laminate": "Laminate", "hardwood": "Hardwood", "carpet": "Carpet", "removal": "Removal / Demo", "notSure": "Not sure yet",
+    "details": "Additional Details", "detailsPh": "Tell us more about your project...",
+    "privacy": "🔒 Your information is private and will never be shared."
+  },
+  "areas": { "title": "We serve all of Utah", "text": "From Southern Utah to the Wasatch Front — we come to you." },
+  "js": { "send": "Send Message →", "sending": "Sending..." }
+}

@@ -1,0 +1,28 @@
+/* ─── WHATSAPP FLOTANTE (escritorio) + BARRA DE CONTACTO (móvil) ─── */
+.wa-float {
+  position: fixed; right: 22px; bottom: 22px; z-index: 90;
+  width: 56px; height: 56px; border-radius: 50%; background: var(--whatsapp);
+  display: grid; place-items: center; box-shadow: 0 10px 26px -8px rgba(0,0,0,.45);
+  transition: transform .2s;
+}
+.wa-float:hover { transform: scale(1.06); }
+.wa-float svg { width: 30px; height: 30px; color: #fff; }
+
+.contact-bar { display: none; }
+
+@media (max-width: 640px) {
+  .wa-float { display: none; }
+  .contact-bar {
+    display: grid; grid-template-columns: 1fr 1fr 1.2fr;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+    background: var(--ink); border-top: 1px solid #333;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .contact-bar a {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 14px 6px; color: #fff; text-decoration: none; font-weight: 600; font-size: .88rem;
+  }
+  .contact-bar a.contact-bar__primary { background: var(--gold); color: var(--ink); }
+  .contact-bar svg { width: 18px; height: 18px; }
+  body { padding-bottom: 52px; }
+}

@@ -1,0 +1,22 @@
+/* ─── LAYOUT & TYPOGRAPHY HELPERS ─── */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+.eyebrow {
+  font-size: .74rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--gold-text); font-weight: 600;
+}
+.on-dark .eyebrow, .eyebrow.on-dark { color: var(--gold); }
+
+.h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin: .35rem 0 1rem; color: var(--ink); }
+.on-dark .h2 { color: #fff; }
+
+.lead { color: var(--gray); font-size: 1.06rem; max-width: 620px; }
+.on-dark .lead { color: var(--gray-on-dark); }
+
+.block { padding: 96px 0; }
+.center { text-align: center; }
+.center .lead { margin: 0 auto; }
+
+@media (max-width: 640px) {
+  .block { padding: 72px 0; }
+}

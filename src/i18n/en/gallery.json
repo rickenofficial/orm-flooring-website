@@ -1,0 +1,9 @@
+{
+  "meta": { "title": "Gallery — ORM Flooring & Services LLC", "description": "See our flooring projects across Utah — LVP, hardwood installation and refinishing." },
+  "header": { "eyebrow": "Our Work", "title": "Floors we've <em>transformed</em>", "desc": "Real projects — real Utah homes and businesses." },
+  "filter": { "label": "Filter:", "aria": "Filter projects", "all": "All Projects", "lvp": "LVP / Vinyl", "hardwood": "Hardwood", "laminate": "Laminate", "carpet": "Carpet" },
+  "projects": "Projects",
+  "cta": { "title": "Like what you see?", "text": "Licensed & Insured — Serving all of Utah — Free Estimates", "estimate": "Get a free estimate" },
+  "lightbox": { "label": "Project photo", "close": "Close", "prev": "Previous photo", "next": "Next photo" },
+  "js": { "count": "Showing {n} projects", "countOne": "Showing 1 project" }
+}

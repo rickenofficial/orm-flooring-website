@@ -1,0 +1,45 @@
+---
+title: {{t.gallery.meta.title}}
+description: {{t.gallery.meta.description}}
+langs: ["en", "es"]
+nav: gallery
+scripts: ["js/pages/gallery.js"]
+jsText: t.gallery.js
+---
+<!-- Las fotos se editan en /admin (panel) o en src/data/gallery.json -->
+<div class="page-header">
+  <div class="page-header-left">
+    <p class="page-eyebrow">{{t.gallery.header.eyebrow}}</p>
+    <h1 class="page-title">{{t.gallery.header.title}}</h1>
+  </div>
+  <div class="page-header-right">
+    <p class="page-desc">{{t.gallery.header.desc}}</p>
+  </div>
+</div>
+
+<div class="filter-bar" role="toolbar" aria-label="{{t.gallery.filter.aria}}">
+  <span class="filter-label">{{t.gallery.filter.label}}</span>
+  {{galleryFilters}}
+</div>
+
+<section class="gallery-section" aria-label="{{t.gallery.projects}}">
+  <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+  <div class="gallery-grid" id="gallery-grid">
+    {{galleryItems}}
+  </div>
+</section>
+
+<div class="cta-strip">
+  <h2>{{t.gallery.cta.title}}</h2>
+  <p>{{t.gallery.cta.text}}</p>
+  <a href="{{url:estimate}}">{{t.gallery.cta.estimate}}</a>
+  <a class="outline" href="{{site.phoneHref}}">📞 {{site.phone}}</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="{{t.gallery.lightbox.label}}" hidden>
+  <button class="lightbox-close" id="lb-close" type="button" aria-label="{{t.gallery.lightbox.close}}">✕</button>
+  <button class="lightbox-prev" id="lb-prev" type="button" aria-label="{{t.gallery.lightbox.prev}}">&#8592;</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lightbox-next" id="lb-next" type="button" aria-label="{{t.gallery.lightbox.next}}">&#8594;</button>
+  <div class="lightbox-caption" id="lb-caption"></div>
+</div>

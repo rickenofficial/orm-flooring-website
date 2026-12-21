@@ -1,0 +1,24 @@
+{
+  "meta": { "title": "Pagos — ORM Flooring & Services LLC", "description": "Paga tu depósito o el saldo final de tu proyecto de pisos en línea, de forma segura." },
+  "header": { "eyebrow": "Pagos seguros", "title": "Paga tu <em>factura</em>", "desc": "Depósitos y saldos finales — con Stripe y Square" },
+  "trust": { "ssl": "Conexión cifrada", "stripe": "Protegido por Stripe", "licensed": "Licenciados y asegurados", "utah": "Empresa de Utah" },
+  "tabs": { "deposit": "Depósito del 50%", "balance": "Saldo final" },
+  "deposit": {
+    "title": "Paga tu depósito", "desc": "Se requiere un depósito del 50% antes de empezar. Escribe el total del proyecto y calculamos el depósito automáticamente.",
+    "doneTitle": "¡Depósito recibido!", "doneText": "¡Gracias! Tu depósito fue procesado.<br>Pronto te confirmamos la fecha de inicio.<br><br>¿Preguntas?",
+    "total": "Total del proyecto ($) *", "totalRow": "Total del proyecto", "dueToday": "Depósito a pagar hoy", "remaining": "Saldo pendiente", "payNow": "Pagas ahora",
+    "refPh": "Ej. ORM-2026-001 o tu dirección"
+  },
+  "balance": {
+    "title": "Paga el saldo final", "desc": "Tu proyecto está terminado — ¡gracias! Paga el saldo pendiente aquí.",
+    "doneTitle": "¡Pago completado!", "doneText": "¡Gracias por confiar en ORM Flooring!<br>Nos encantaría tu reseña en",
+    "amount": "Saldo a pagar ($) *", "due": "Saldo final"
+  },
+  "form": { "fname": "Nombre *", "lname": "Apellido *", "email": "Correo *", "ref": "Referencia del proyecto / factura", "card": "Datos de la tarjeta", "orPay": "o paga con", "square": "Pagar con Square", "secured": "Protegido por", "noStore": "Nunca guardamos los datos de tu tarjeta." },
+  "js": {
+    "enterAmount": "Escribe el monto para continuar", "payDeposit": "Pagar depósito — {amount}", "payBalance": "Pagar saldo — {amount}",
+    "processing": "Procesando...", "needDeposit": "Escribe tu nombre, correo y el total del proyecto.", "needBalance": "Escribe tu nombre, correo y el saldo a pagar.",
+    "error": "Algo salió mal. Llámanos al (385) 955-7472.",
+    "prDeposit": "ORM Flooring — Depósito 50%", "prBalance": "ORM Flooring — Saldo final", "prDefault": "ORM Flooring — Pago"
+  }
+}

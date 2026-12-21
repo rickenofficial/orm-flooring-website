@@ -1,0 +1,182 @@
+---
+title: {{t.home.meta.title}}
+description: {{t.home.meta.description}}
+langs: ["en", "es"]
+nav: home
+---
+<section class="hero on-dark">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">{{t.home.hero.eyebrow}}</p>
+      <h1>{{t.home.hero.title}}</h1>
+      <p class="hero__sub">{{t.home.hero.sub}}</p>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="{{url:estimate}}">{{t.cta.estimate}}</a>
+        <a class="btn btn--outline-light" href="{{site.phoneHref}}"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{site.phone}}</a>
+      </div>
+      <ul class="trust">
+        <li><span class="rating-stars" aria-hidden="true">★★★★★</span>{{t.home.hero.rating}}</li>
+        <li><svg aria-hidden="true"><use href="#i-shield"/></svg>{{t.home.hero.licensed}}</li>
+        <li><svg aria-hidden="true"><use href="#i-chat"/></svg>{{t.home.hero.spanish}}</li>
+      </ul>
+    </div>
+    <div class="mosaic">
+      <figure>
+        <img src="{{img:900:/images/gallery/09-hardwood-accent-wall-detail.jpg}}" alt="{{t.home.hero.alt1}}" width="337" height="600" fetchpriority="high">
+        <figcaption>{{t.home.hero.cap}}</figcaption>
+      </figure>
+      <figure>
+        <img src="{{img:900:/images/gallery/08-hardwood-accent-wall-room.jpg}}" alt="{{t.home.hero.alt2}}" width="337" height="600">
+      </figure>
+      <figure>
+        <img src="{{img:900:/images/gallery/01-lvp-kitchen-living-area.jpg}}" alt="{{t.home.hero.alt3}}" width="800" height="450">
+        <figcaption>LVP</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="wrap center">
+    <p class="eyebrow">{{t.home.services.eyebrow}}</p>
+    <h2 class="h2">{{t.home.services.title}}</h2>
+    <p class="lead">{{t.home.services.lead}}</p>
+  </div>
+  <div class="wrap service-cards">
+    <article class="service-card reveal">
+      <div class="service-card__icon"><svg aria-hidden="true"><use href="#i-hardwood"/></svg></div>
+      <h3>{{t.home.services.hardwood}}</h3>
+      <p>{{t.home.services.hardwoodText}}</p>
+      <a href="{{url:estimate}}?service=hardwood">{{t.home.services.price}}</a>
+    </article>
+    <article class="service-card reveal">
+      <div class="service-card__icon"><svg aria-hidden="true"><use href="#i-lvp"/></svg></div>
+      <h3>LVP / LVT</h3>
+      <p>{{t.home.services.lvpText}}</p>
+      <a href="{{url:estimate}}?service=lvp">{{t.home.services.price}}</a>
+    </article>
+    <article class="service-card reveal">
+      <div class="service-card__icon"><svg aria-hidden="true"><use href="#i-laminate"/></svg></div>
+      <h3>{{t.home.services.laminate}}</h3>
+      <p>{{t.home.services.laminateText}}</p>
+      <a href="{{url:estimate}}?service=laminate">{{t.home.services.price}}</a>
+    </article>
+    <article class="service-card reveal">
+      <div class="service-card__icon"><svg aria-hidden="true"><use href="#i-carpet"/></svg></div>
+      <h3>{{t.home.services.carpet}}</h3>
+      <p>{{t.home.services.carpetText}}</p>
+      <a href="{{url:estimate}}?service=carpet">{{t.home.services.price}}</a>
+    </article>
+  </div>
+</section>
+
+<section class="block work" id="work">
+  <div class="wrap">
+    <div class="work__head">
+      <div>
+        <p class="eyebrow">{{t.home.work.eyebrow}}</p>
+        <h2 class="h2">{{t.home.work.title}}</h2>
+      </div>
+      <a class="btn btn--dark" href="{{url:gallery}}">{{t.home.work.cta}}</a>
+    </div>
+    <div class="work__grid">
+      <figure class="reveal"><img src="{{img:900:/images/gallery/07-hardwood-bedroom-finish.jpg}}" alt="{{t.home.work.c1}}" width="337" height="600" loading="lazy"><figcaption>{{t.home.work.c1}}</figcaption></figure>
+      <figure class="reveal"><img src="{{img:900:/images/gallery/02-lvp-charcoal-gray-full-room.jpg}}" alt="{{t.home.work.c2}}" width="800" height="450" loading="lazy"><figcaption>{{t.home.work.c2}}</figcaption></figure>
+      <figure class="reveal"><img src="{{img:900:/images/gallery/10-hardwood-sanding-refinish.jpg}}" alt="{{t.home.work.c3}}" width="337" height="600" loading="lazy"><figcaption>{{t.home.work.c3}}</figcaption></figure>
+      <figure class="reveal"><img src="{{img:900:/images/gallery/03-lvp-open-floor-plan.jpg}}" alt="{{t.home.work.c4}}" width="800" height="450" loading="lazy"><figcaption>{{t.home.work.c4}}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="process">
+  <div class="wrap">
+    <p class="eyebrow">{{t.home.process.eyebrow}}</p>
+    <h2 class="h2">{{t.home.process.title}}</h2>
+    <ol class="process">
+      <li class="process-step reveal"><div class="process-step__n" aria-hidden="true">01</div><h3>{{t.home.process.s1}}</h3><p>{{t.home.process.s1Text}}</p></li>
+      <li class="process-step reveal"><div class="process-step__n" aria-hidden="true">02</div><h3>{{t.home.process.s2}}</h3><p>{{t.home.process.s2Text}}</p></li>
+      <li class="process-step reveal"><div class="process-step__n" aria-hidden="true">03</div><h3>{{t.home.process.s3}}</h3><p>{{t.home.process.s3Text}}</p></li>
+      <li class="process-step reveal"><div class="process-step__n" aria-hidden="true">04</div><h3>{{t.home.process.s4}}</h3><p>{{t.home.process.s4Text}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block why on-dark">
+  <div class="wrap why__grid">
+    <div>
+      <p class="eyebrow">{{t.home.why.eyebrow}}</p>
+      <h2 class="h2">{{t.home.why.title}}</h2>
+      <p class="lead">{{t.home.why.lead}}</p>
+      <div class="btn-row" style="margin-top:28px"><a class="btn btn--gold" href="{{url:estimate}}">{{t.cta.estimate}}</a></div>
+    </div>
+    <ul class="checks">
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>{{t.home.why.c1}}</strong><span>{{t.home.why.c1Text}}</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>{{t.home.why.c2}}</strong><span>{{t.home.why.c2Text}}</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>{{t.home.why.c3}}</strong><span>{{t.home.why.c3Text}}</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>{{t.home.why.c4}}</strong><span>{{t.home.why.c4Text}}</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="reviews">
+  <div class="wrap center">
+    <p class="eyebrow">{{t.home.reviews.eyebrow}}</p>
+    <h2 class="h2">{{t.home.reviews.title}}</h2>
+  </div>
+  <div class="wrap reviews">
+    <!-- Reseñas reales copiadas de Google. Para agregar otra, copia un bloque .review -->
+    <figure class="review reveal">
+      <div class="rating-stars" aria-label="5/5">★★★★★</div>
+      <blockquote lang="es">“Excelente empresa, me gustó cómo realizaron el trabajo que le pedí, son muy responsables y puntuales.”</blockquote>
+      <figcaption class="review__who"><strong>Ramon Rodriguez</strong> · Google</figcaption>
+    </figure>
+    <figure class="review reveal">
+      <div class="rating-stars" aria-label="5/5">★★★★★</div>
+      <blockquote lang="es">“Excelente trabajo.”</blockquote>
+      <figcaption class="review__who"><strong>Arledys Barranco</strong> · Google</figcaption>
+    </figure>
+    <div class="review review--google reveal">
+      <div class="review__score">5.0 <span class="rating-stars" aria-hidden="true">★★★★★</span></div>
+      <p>{{t.home.reviews.googleText}}</p>
+      <a class="btn btn--gold" href="{{site.googleReviews}}" target="_blank" rel="noopener">{{t.home.reviews.all}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="wrap center">
+    <p class="eyebrow">{{t.home.areas.eyebrow}}</p>
+    <h2 class="h2">{{t.home.areas.title}}</h2>
+    <ul class="chips">
+      {{serviceAreaChips}}
+      <li>{{t.home.areas.more}}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">{{t.home.faq.eyebrow}}</p><h2 class="h2">{{t.home.faq.title}}</h2></div>
+    <div class="faq">
+      <details><summary>{{t.home.faq.q1}}</summary><p>{{t.home.faq.a1}}</p></details>
+      <details><summary>{{t.home.faq.q2}}</summary><p>{{t.home.faq.a2}}</p></details>
+      <details><summary>{{t.home.faq.q3}}</summary><p>{{t.home.faq.a3}}</p></details>
+      <details><summary>{{t.home.faq.q4}}</summary><p>{{t.home.faq.a4}}</p></details>
+      <details><summary>{{t.home.faq.q5}}</summary><p>{{t.home.faq.a5}}</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block cta-band">
+  <div class="wrap center">
+    <h2 class="h2">{{t.home.cta.title}}</h2>
+    <p>{{t.home.cta.text}}</p>
+    <div class="btn-row">
+      <a class="btn btn--dark" href="{{url:estimate}}">{{t.cta.online}}</a>
+      <a class="btn btn--dark" href="{{site.phoneHref}}"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{t.cta.callNow}}</a>
+      <a class="btn btn--whatsapp" href="{{site.whatsapp}}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+{{> schema-business}}

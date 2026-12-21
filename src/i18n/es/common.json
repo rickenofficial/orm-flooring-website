@@ -1,0 +1,38 @@
+{
+  "a11y": {
+    "skip": "Ir al contenido",
+    "menu": "Menú",
+    "language": "Idioma",
+    "home": "ORM Flooring & Services LLC — Inicio",
+    "quickContact": "Contacto rápido"
+  },
+  "top": {
+    "left": "Licenciados y asegurados · Estimados gratis · Hablamos español"
+  },
+  "nav": {
+    "services": "Servicios",
+    "gallery": "Trabajos",
+    "reviews": "Reseñas",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "payments": "Pagos",
+    "estimate": "Estimado gratis"
+  },
+  "cta": {
+    "estimate": "Pide tu estimado gratis",
+    "call": "Llamar",
+    "callNow": "Llamar ahora",
+    "online": "Pedir estimado en línea"
+  },
+  "footer": {
+    "about": "Contratista de pisos con licencia y seguro en Utah. Residencial y comercial.",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "hardwood": "Instalación de madera",
+    "lvp": "Instalación de LVP / LVT",
+    "laminate": "Instalación de laminado",
+    "carpet": "Instalación de alfombra",
+    "area": "Utah · Servimos en todo el estado",
+    "legal": "Licenciados y asegurados · Utah"
+  }
+}

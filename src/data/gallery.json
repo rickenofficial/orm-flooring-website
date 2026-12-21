@@ -1,0 +1,76 @@
+{
+  "photos": [
+    {
+      "image": "/images/gallery/01-lvp-kitchen-living-area.jpg",
+      "category": "lvp",
+      "label": "LVP — Kitchen & Living Area",
+      "label_es": "LVP — Cocina y sala"
+    },
+    {
+      "image": "/images/gallery/02-lvp-charcoal-gray-full-room.jpg",
+      "category": "lvp",
+      "label": "LVP — Charcoal Gray Full Room",
+      "label_es": "LVP — Cuarto completo gris carbón"
+    },
+    {
+      "image": "/images/gallery/03-lvp-open-floor-plan.jpg",
+      "category": "lvp",
+      "label": "LVP — Open Floor Plan",
+      "label_es": "LVP — Concepto abierto"
+    },
+    {
+      "image": "/images/gallery/04-lvp-entryway-hallway.jpg",
+      "category": "lvp",
+      "label": "LVP — Entryway & Hallway",
+      "label_es": "LVP — Entrada y pasillo"
+    },
+    {
+      "image": "/images/gallery/05-hardwood-red-oak-bedroom.jpg",
+      "category": "hardwood",
+      "label": "Hardwood Red Oak — Bedroom",
+      "label_es": "Madera red oak — Cuarto"
+    },
+    {
+      "image": "/images/gallery/06-hardwood-room-installation.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Room Installation",
+      "label_es": "Madera — Instalación en cuarto"
+    },
+    {
+      "image": "/images/gallery/07-hardwood-bedroom-finish.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Bedroom Finish",
+      "label_es": "Madera — Acabado en cuarto"
+    },
+    {
+      "image": "/images/gallery/08-hardwood-accent-wall-room.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Accent Wall Room",
+      "label_es": "Madera — Cuarto con pared de acento"
+    },
+    {
+      "image": "/images/gallery/09-hardwood-accent-wall-detail.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Accent Wall Detail",
+      "label_es": "Madera — Detalle de pared de acento"
+    },
+    {
+      "image": "/images/gallery/10-hardwood-sanding-refinish.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Sanding & Refinish",
+      "label_es": "Madera — Lijado y refinishing"
+    },
+    {
+      "image": "/images/gallery/11-hardwood-hallway-doorways.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Hallway & Doorways",
+      "label_es": "Madera — Pasillo y puertas"
+    },
+    {
+      "image": "/images/gallery/12-hardwood-multi-room-project.jpg",
+      "category": "hardwood",
+      "label": "Hardwood — Multi-room Project",
+      "label_es": "Madera — Proyecto de varios cuartos"
+    }
+  ]
+}

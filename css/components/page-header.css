@@ -1,0 +1,15 @@
+/* ─── PAGE HEADER (páginas internas) ─── */
+.page-header{padding:5rem 3rem 4rem;background:var(--dark);display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:3rem}
+.page-header-left{animation:fadeUp 0.7s 0.1s both}
+.page-header-right{animation:fadeUp 0.7s 0.3s both}
+.page-eyebrow{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.page-title{font-family:var(--font-serif);font-size:clamp(2.5rem,4vw,3.8rem);font-weight:300;color:var(--white);line-height:1.1}
+.page-title em{font-style:italic;color:var(--gold-light)}
+.page-desc{font-size:0.9rem;line-height:1.8;color:var(--gray-on-dark);max-width:400px}
+
+@media (max-width: 900px) {
+  .page-header{grid-template-columns:1fr;padding:3.5rem 1.5rem 3rem}
+}
+.page-header--center{grid-template-columns:1fr;text-align:center}
+.page-header--center .page-header-left{max-width:600px;margin:0 auto}
+.page-header--center .page-desc{margin:0 auto}

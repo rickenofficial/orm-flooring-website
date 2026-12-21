@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────
+#  Panel de contenido (Decap CMS) — ormflooring.com/admin
+#  Cada cambio que guardas aquí se convierte en un commit en GitHub (rama main),
+#  y Netlify vuelve a publicar el sitio solo en 1–2 minutos.
+#  Login: Netlify Identity + Git Gateway (se activan en el panel de Netlify).
+# ─────────────────────────────────────────────
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Galería: actualiza {{slug}} (desde el panel)"
+    uploadMedia: "Galería: sube foto {{path}}"
+    deleteMedia: "Galería: borra foto {{path}}"
+
+locale: es
+site_url: https://ormflooring.com
+display_url: https://ormflooring.com
+logo_url: /images/favicon.svg
+
+# Fotos subidas desde el panel
+media_folder: images/gallery
+public_folder: /images/gallery
+
+collections:
+  - name: gallery
+    label: Galería
+    description: Fotos de proyectos que aparecen en /gallery.html (inglés y español).
+    files:
+      - name: photos
+        label: Fotos de la galería
+        file: src/data/gallery.json
+        fields:
+          - label: Fotos
+            name: photos
+            widget: list
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.label}}"
+            hint: "La primera foto de la lista es la primera en la galería. Arrastra para cambiar el orden."
+            fields:
+              - label: Foto
+                name: image
+                widget: image
+                choose_url: false
+                hint: "JPG o PNG. Fotos horizontales se ven mejor."
+              - label: Tipo de piso
+                name: category
+                widget: select
+                options:
+                  - { label: "LVP / Vinil", value: lvp }
+                  - { label: "Madera (Hardwood)", value: hardwood }
+                  - { label: "Laminado", value: laminate }
+                  - { label: "Alfombra", value: carpet }
+              - label: Descripción en inglés
+                name: label
+                widget: string
+                hint: "Ej. Hardwood — Kitchen, West Jordan"
+              - label: Descripción en español
+                name: label_es
+                widget: string
+                required: false
+                hint: "Ej. Madera — Cocina, West Jordan. Si la dejas vacía se usa la de inglés."

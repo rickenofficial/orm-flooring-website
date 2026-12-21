@@ -1,0 +1,21 @@
+{
+  "meta": { "title": "Contacto — ORM Flooring & Services LLC", "description": "Contacta a ORM Flooring. Llama al (385) 955-7472, escríbenos por WhatsApp o pide un estimado gratis en línea." },
+  "header": { "eyebrow": "Contáctanos", "title": "Hablemos de tus <em>pisos</em>", "desc": "Llena el formulario y te respondemos en menos de 24 horas. El estimado siempre es gratis." },
+  "info": {
+    "title": "Contáctanos directo", "phone": "Teléfono", "whatsappText": "Escríbenos por WhatsApp", "email": "Correo",
+    "area": "Área de servicio", "areaText": "Todo Utah — vamos a tu casa",
+    "call": "Llamar al (385) 955-7472", "chat": "Escribir por WhatsApp", "sendEmail": "Enviar un correo"
+  },
+  "hours": { "title": "Horario", "weekdays": "Lunes a viernes", "saturday": "Sábado", "sunday": "Domingo", "byAppt": "Con cita" },
+  "form": {
+    "title": "Pide un estimado gratis", "sub": "Cuéntanos de tu proyecto y te respondemos en menos de 24 horas.",
+    "success": "¡Gracias! Te contactamos en menos de 24 horas.", "error": "Algo salió mal. Llámanos al (385) 955-7472.",
+    "fname": "Nombre *", "lname": "Apellido *", "phone": "Teléfono *", "email": "Correo electrónico",
+    "city": "Ciudad *", "cityPh": "West Valley City, Salt Lake City, Ogden...",
+    "service": "Servicio que necesitas", "laminate": "Laminado", "hardwood": "Madera", "carpet": "Alfombra", "removal": "Quitar piso / Demolición", "notSure": "Todavía no sé",
+    "details": "Más detalles", "detailsPh": "Cuéntanos más de tu proyecto...",
+    "privacy": "🔒 Tus datos son privados y nunca se comparten."
+  },
+  "areas": { "title": "Servimos en todo Utah", "text": "Desde el sur de Utah hasta el Wasatch Front — vamos a donde estés." },
+  "js": { "send": "Enviar mensaje →", "sending": "Enviando..." }
+}

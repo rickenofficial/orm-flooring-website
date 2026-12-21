@@ -1,0 +1,24 @@
+{
+  "meta": { "title": "Payments — ORM Flooring & Services LLC", "description": "Pay your flooring deposit or final balance securely online." },
+  "header": { "eyebrow": "Secure Payments", "title": "Pay your <em>invoice</em>", "desc": "Deposits & final balances — powered by Stripe & Square" },
+  "trust": { "ssl": "SSL Encrypted", "stripe": "Stripe Secured", "licensed": "Licensed & Insured", "utah": "Utah Based" },
+  "tabs": { "deposit": "50% Deposit", "balance": "Final Balance" },
+  "deposit": {
+    "title": "Pay Your Deposit", "desc": "A 50% deposit is required before work begins. Enter the total project amount and we'll calculate your deposit automatically.",
+    "doneTitle": "Deposit Received!", "doneText": "Thank you! Your deposit has been processed.<br>We'll confirm your start date shortly.<br><br>Questions?",
+    "total": "Total Project Amount ($) *", "totalRow": "Total Project", "dueToday": "Deposit Due Today", "remaining": "Remaining Balance", "payNow": "You Pay Now",
+    "refPh": "e.g. ORM-2026-001 or your address"
+  },
+  "balance": {
+    "title": "Pay Final Balance", "desc": "Your project is complete — thank you! Pay your remaining balance below.",
+    "doneTitle": "Payment Complete!", "doneText": "Thank you for trusting ORM Flooring!<br>We'd love a review on",
+    "amount": "Balance Amount ($) *", "due": "Final Balance Due"
+  },
+  "form": { "fname": "First Name *", "lname": "Last Name *", "email": "Email *", "ref": "Project / Invoice Reference", "card": "Card Details", "orPay": "or pay with", "square": "Pay with Square", "secured": "Secured by", "noStore": "We never store your card info." },
+  "js": {
+    "enterAmount": "Enter amount above to continue", "payDeposit": "Pay Deposit — {amount}", "payBalance": "Pay Balance — {amount}",
+    "processing": "Processing...", "needDeposit": "Please fill in your name, email, and project amount.", "needBalance": "Please fill in your name, email, and balance amount.",
+    "error": "Something went wrong. Please call (385) 955-7472.",
+    "prDeposit": "ORM Flooring 50% Deposit", "prBalance": "ORM Flooring Final Balance", "prDefault": "ORM Flooring Payment"
+  }
+}

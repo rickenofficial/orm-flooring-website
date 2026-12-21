@@ -1,0 +1,27 @@
+/* ─────────────────────────────────────────
+   ORM Flooring — hoja de estilos principal
+   build.js une estos @import en un solo archivo
+   con hash (assets/main.[hash].css) para producción.
+   Para agregar un módulo: crea el archivo y añádelo aquí.
+   ───────────────────────────────────────── */
+
+/* Base */
+@import "base/tokens.css";
+@import "base/reset.css";
+@import "base/layout.css";
+
+/* Componentes compartidos */
+@import "components/buttons.css";
+@import "components/header.css";
+@import "components/footer.css";
+@import "components/contact-bar.css";
+@import "components/page-header.css";
+@import "components/forms.css";
+@import "components/reveal.css";
+
+/* Páginas */
+@import "pages/home.css";
+@import "pages/gallery.css";
+@import "pages/contact.css";
+@import "pages/estimate.css";
+@import "pages/payments.css";

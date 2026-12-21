@@ -1,0 +1,81 @@
+---
+title: {{t.contact.meta.title}}
+description: {{t.contact.meta.description}}
+langs: ["en", "es"]
+nav: contact
+scripts: ["js/pages/contact.js"]
+jsText: t.contact.js
+---
+<div class="page-header">
+  <div class="page-header-left">
+    <p class="page-eyebrow">{{t.contact.header.eyebrow}}</p>
+    <h1 class="page-title">{{t.contact.header.title}}</h1>
+  </div>
+  <div class="page-header-right">
+    <p class="page-desc">{{t.contact.header.desc}}</p>
+  </div>
+</div>
+
+<div class="contact-section">
+  <div class="contact-info">
+    <div class="info-block">
+      <h2 class="info-title">{{t.contact.info.title}}</h2>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📞</div><div class="info-text"><strong>{{t.contact.info.phone}}</strong><a href="{{site.phoneHref}}">{{site.phone}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">💬</div><div class="info-text"><strong>WhatsApp</strong><a href="{{site.whatsapp}}" target="_blank" rel="noopener">{{t.contact.info.whatsappText}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📧</div><div class="info-text"><strong>{{t.contact.info.email}}</strong><a href="mailto:{{site.email}}">{{site.email}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📍</div><div class="info-text"><strong>{{t.contact.info.area}}</strong><span>{{t.contact.info.areaText}}</span></div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="quick-actions">
+      <a href="{{site.phoneHref}}" class="quick-btn call"><span aria-hidden="true">📞</span> {{t.contact.info.call}}</a>
+      <a href="{{site.whatsapp}}" target="_blank" rel="noopener" class="quick-btn whatsapp"><span aria-hidden="true">💬</span> {{t.contact.info.chat}}</a>
+      <a href="mailto:{{site.email}}" class="quick-btn email"><span aria-hidden="true">📧</span> {{t.contact.info.sendEmail}}</a>
+    </div>
+    <div class="divider"></div>
+    <div class="info-block">
+      <h2 class="info-title">{{t.contact.hours.title}}</h2>
+      <div class="hours-grid">
+        <div class="hours-row"><span>{{t.contact.hours.weekdays}}</span><span>7:00 AM – 7:00 PM</span></div>
+        <div class="hours-row"><span>{{t.contact.hours.saturday}}</span><span>8:00 AM – 5:00 PM</span></div>
+        <div class="hours-row"><span>{{t.contact.hours.sunday}}</span><span>{{t.contact.hours.byAppt}}</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-form-wrap">
+    <h2 class="form-title">{{t.contact.form.title}}</h2>
+    <p class="form-subtitle">{{t.contact.form.sub}}</p>
+    <div class="alert success" id="successAlert" role="status" hidden>✅ <span>{{t.contact.form.success}}</span></div>
+    <div class="alert error" id="errorAlert" role="alert" hidden>⚠️ <span>{{t.contact.form.error}}</span></div>
+    <form id="contactForm">
+      <div class="form-row">
+        <div class="form-group"><label for="c-fname">{{t.contact.form.fname}}</label><input type="text" id="c-fname" name="first_name" autocomplete="given-name" placeholder="John" required></div>
+        <div class="form-group"><label for="c-lname">{{t.contact.form.lname}}</label><input type="text" id="c-lname" name="last_name" autocomplete="family-name" placeholder="Smith" required></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="c-phone">{{t.contact.form.phone}}</label><input type="tel" id="c-phone" name="phone" autocomplete="tel" placeholder="(385) 000-0000" required></div>
+        <div class="form-group"><label for="c-email">{{t.contact.form.email}}</label><input type="email" id="c-email" name="email" autocomplete="email" placeholder="john@email.com"></div>
+      </div>
+      <div class="form-group"><label for="c-city">{{t.contact.form.city}}</label><input type="text" id="c-city" name="city" autocomplete="address-level2" placeholder="{{t.contact.form.cityPh}}" required></div>
+      <fieldset class="form-group">
+        <legend class="form-legend">{{t.contact.form.service}}</legend>
+        <div class="service-checkboxes">
+          <label class="checkbox-label"><input type="checkbox" name="service" value="LVP/LVT"> LVP / LVT</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Hardwood"> {{t.contact.form.hardwood}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Laminate"> {{t.contact.form.laminate}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Carpet"> {{t.contact.form.carpet}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Removal"> {{t.contact.form.removal}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Not sure"> {{t.contact.form.notSure}}</label>
+        </div>
+      </fieldset>
+      <div class="form-group"><label for="c-message">{{t.contact.form.details}}</label><textarea id="c-message" name="message" placeholder="{{t.contact.form.detailsPh}}"></textarea></div>
+      <button type="submit" class="submit-btn" id="submitBtn">{{t.contact.js.send}}</button>
+      <p class="form-note">{{t.contact.form.privacy}}</p>
+    </form>
+  </div>
+</div>
+
+<div class="map-strip">
+  <div class="map-strip-text"><h2>{{t.contact.areas.title}}</h2><p>{{t.contact.areas.text}}</p></div>
+  <ul class="service-areas">{{serviceAreaTags}}</ul>
+</div>
