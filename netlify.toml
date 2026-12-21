@@ -34,11 +34,18 @@
 
 # Paneles internos: que Google no los indexe.
 [[headers]]
-  for = "/admin.html"
+  for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"
 
 [[headers]]
   for = "/referrals.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# El panel viejo ahora vive en /admin/ (Decap CMS)
+[[redirects]]
+  from = "/admin.html"
+  to = "/admin/"
+  status = 301

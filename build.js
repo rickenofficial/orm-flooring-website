@@ -165,7 +165,7 @@ function imageSize(file) {
 // En local se usan los archivos tal cual.
 const ON_NETLIFY = process.env.NETLIFY === 'true';
 function img(src, width) {
-  return ON_NETLIFY ? `/.netlify/images?url=${encodeURIComponent(src)}&amp;w=${width}` : src;
+  return ON_NETLIFY ? `/.netlify/images?url=${encodeURIComponent(src)}&amp;w=${width}` : encodeURI(src);
 }
 
 // ─── BLOQUES GENERADOS ───
@@ -177,6 +177,7 @@ function loadGallery() {
     const file = path.join(ROOT, p.image);
     if (!fs.existsSync(file)) throw new Error(`gallery.json: no existe la foto ${p.image} (foto #${i + 1})`);
     if (!GALLERY_CATEGORIES.includes(p.category)) throw new Error(`gallery.json: categoría inválida "${p.category}" en ${p.image}`);
+    if (!/\.(jpe?g|png|webp|avif)$/i.test(p.image)) throw new Error(`gallery.json: formato no soportado en ${p.image} (usa JPG o PNG)`);
     return { ...p, size: imageSize(file) };
   });
 }
@@ -314,7 +315,7 @@ function build() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     sitemap.map(u => `  <url><loc>${u}</loc></url>`).join('\n') + '\n</urlset>\n');
   write(path.join(DIST, 'robots.txt'),
-    `User-agent: *\nDisallow: /admin.html\nDisallow: /referrals.html\n\nSitemap: ${site.url}/sitemap.xml\n`);
+    `User-agent: *\nDisallow: /admin/\nDisallow: /referrals.html\n\nSitemap: ${site.url}/sitemap.xml\n`);
 
   checkLinks();
   console.log(`✔ Build listo en ${Date.now() - t0} ms → dist/ (${sitemap.length} páginas en el sitemap)`);
@@ -329,7 +330,7 @@ function checkLinks() {
     const html = read(file);
     for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
       if (url.startsWith('/.netlify/')) continue;
-      let target = path.join(DIST, url);
+      let target = path.join(DIST, decodeURIComponent(url));
       if (url.endsWith('/')) target = path.join(target, 'index.html');
       if (!fs.existsSync(target)) broken.push(`${path.relative(DIST, file)} → ${url}`);
     }
