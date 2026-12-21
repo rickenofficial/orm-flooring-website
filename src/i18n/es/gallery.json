@@ -1,0 +1,9 @@
+{
+  "meta": { "title": "Galería — ORM Flooring & Services LLC", "description": "Mira nuestros proyectos de pisos en Utah — LVP, instalación y refinishing de madera." },
+  "header": { "eyebrow": "Nuestro trabajo", "title": "Pisos que hemos <em>transformado</em>", "desc": "Proyectos reales — casas y negocios reales en Utah." },
+  "filter": { "label": "Filtrar:", "aria": "Filtrar proyectos", "all": "Todos", "lvp": "LVP / Vinil", "hardwood": "Madera", "laminate": "Laminado", "carpet": "Alfombra" },
+  "projects": "Proyectos",
+  "cta": { "title": "¿Te gusta lo que ves?", "text": "Licenciados y asegurados — Servimos en todo Utah — Estimados gratis", "estimate": "Pide tu estimado gratis" },
+  "lightbox": { "label": "Foto del proyecto", "close": "Cerrar", "prev": "Foto anterior", "next": "Foto siguiente" },
+  "js": { "count": "Mostrando {n} proyectos", "countOne": "Mostrando 1 proyecto" }
+}

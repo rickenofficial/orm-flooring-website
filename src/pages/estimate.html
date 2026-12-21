@@ -1,285 +1,205 @@
 ---
-title: Free Estimate — ORM Flooring &amp; Services LLC
-description: Request a free flooring estimate from ORM Flooring & Services LLC. Hardwood, LVP, laminate and carpet installation across Utah.
+title: {{t.estimate.meta.title}}
+description: {{t.estimate.meta.description}}
+langs: ["en", "es"]
 nav: estimate
 scripts: ["js/pages/estimate.js"]
+jsText: t.estimate.js
 ---
-<!-- HEADER -->
+<!-- Los "value" de las opciones quedan en inglés: es lo que te llega por correo.
+     Solo cambia el texto que ve el cliente. -->
 <div class="page-header">
   <div class="page-header-left">
-    <p class="page-eyebrow">100% Free — No Obligation</p>
-    <h1 class="page-title">Get your free <em>estimate</em></h1>
-    <p class="page-desc">Fill out the form below and we'll get back to you within 24 hours with a detailed quote. No pressure, no hidden fees — just honest pricing.</p>
+    <p class="page-eyebrow">{{t.estimate.header.eyebrow}}</p>
+    <h1 class="page-title">{{t.estimate.header.title}}</h1>
+    <p class="page-desc">{{t.estimate.header.desc}}</p>
   </div>
   <div class="page-header-right">
     <ul class="promise-list">
-      <li class="promise-item">
-        <span class="promise-icon">⚡</span>
-        <div class="promise-text"><strong>Response within 24 hours</strong><span>Usually same day</span></div>
-      </li>
-      <li class="promise-item">
-        <span class="promise-icon">💰</span>
-        <div class="promise-text"><strong>Transparent pricing</strong><span>No hidden fees, ever</span></div>
-      </li>
-      <li class="promise-item">
-        <span class="promise-icon">📐</span>
-        <div class="promise-text"><strong>Accurate quotes</strong><span>Based on your exact measurements</span></div>
-      </li>
-      <li class="promise-item">
-        <span class="promise-icon">✅</span>
-        <div class="promise-text"><strong>Licensed & Insured</strong><span>Utah State Contractor</span></div>
-      </li>
+      <li class="promise-item"><span class="promise-icon" aria-hidden="true">⚡</span><div class="promise-text"><strong>{{t.estimate.header.p1}}</strong><span>{{t.estimate.header.p1Sub}}</span></div></li>
+      <li class="promise-item"><span class="promise-icon" aria-hidden="true">💰</span><div class="promise-text"><strong>{{t.estimate.header.p2}}</strong><span>{{t.estimate.header.p2Sub}}</span></div></li>
+      <li class="promise-item"><span class="promise-icon" aria-hidden="true">📐</span><div class="promise-text"><strong>{{t.estimate.header.p3}}</strong><span>{{t.estimate.header.p3Sub}}</span></div></li>
+      <li class="promise-item"><span class="promise-icon" aria-hidden="true">✅</span><div class="promise-text"><strong>{{t.estimate.header.p4}}</strong><span>{{t.estimate.header.p4Sub}}</span></div></li>
     </ul>
   </div>
 </div>
 
-<!-- STEP INDICATORS -->
 <div class="steps-bar" id="steps-bar">
-  <div class="step">
-    <div class="step-num active" id="snum-1">1</div>
-    <span class="step-label active" id="slabel-1">Contact</span>
-  </div>
-  <span class="step-arrow">›</span>
-  <div class="step">
-    <div class="step-num" id="snum-2">2</div>
-    <span class="step-label" id="slabel-2">Services</span>
-  </div>
-  <span class="step-arrow">›</span>
-  <div class="step">
-    <div class="step-num" id="snum-3">3</div>
-    <span class="step-label" id="slabel-3">Measurements</span>
-  </div>
-  <span class="step-arrow">›</span>
-  <div class="step">
-    <div class="step-num" id="snum-4">4</div>
-    <span class="step-label" id="slabel-4">Photos</span>
-  </div>
-  <span class="step-arrow">›</span>
-  <div class="step">
-    <div class="step-num" id="snum-5">5</div>
-    <span class="step-label" id="slabel-5">Review</span>
-  </div>
+  <div class="step"><div class="step-num active" id="snum-1">1</div><span class="step-label active" id="slabel-1">{{t.estimate.steps.s1}}</span></div>
+  <span class="step-arrow" aria-hidden="true">›</span>
+  <div class="step"><div class="step-num" id="snum-2">2</div><span class="step-label" id="slabel-2">{{t.estimate.steps.s2}}</span></div>
+  <span class="step-arrow" aria-hidden="true">›</span>
+  <div class="step"><div class="step-num" id="snum-3">3</div><span class="step-label" id="slabel-3">{{t.estimate.steps.s3}}</span></div>
+  <span class="step-arrow" aria-hidden="true">›</span>
+  <div class="step"><div class="step-num" id="snum-4">4</div><span class="step-label" id="slabel-4">{{t.estimate.steps.s4}}</span></div>
+  <span class="step-arrow" aria-hidden="true">›</span>
+  <div class="step"><div class="step-num" id="snum-5">5</div><span class="step-label" id="slabel-5">{{t.estimate.steps.s5}}</span></div>
 </div>
 
 <div class="estimate-wrap">
 
-  <!-- SUCCESS SCREEN -->
-  <div class="success-screen" id="success-screen">
-    <div class="success-circle">🎉</div>
-    <h2>Estimate Request Sent!</h2>
-    <p>Thank you! We received your estimate request and will get back to you within 24 hours — usually same day.<br><br>In the meantime, feel free to call or text us directly.</p>
-    <div class="success-actions">
-      <a href="tel:+13859557472" class="success-actions a btn-call">📞 Call Us</a>
-      <a href="{{site.whatsapp}}" class="btn-wa-success" target="_blank" rel="noopener">💬 WhatsApp</a>
-    </div>
-  </div>
-
-  <!-- STEP 1 — CONTACT -->
+  <!-- PASO 1 — CONTACTO -->
   <div class="step-panel active" id="panel-1">
     <div class="step-header">
-      <p class="step-number">Step 1 of 5</p>
-      <h2 class="step-title">Your contact info</h2>
-      <p class="step-subtitle">We'll use this to send you your quote and schedule the in-home estimate.</p>
+      <p class="step-number">{{t.estimate.s1.num}}</p>
+      <h2 class="step-title">{{t.estimate.s1.title}}</h2>
+      <p class="step-subtitle">{{t.estimate.s1.sub}}</p>
     </div>
     <div class="form-row">
-      <div class="form-group">
-        <label>First Name *</label>
-        <input type="text" id="s1-fname" placeholder="John">
-      </div>
-      <div class="form-group">
-        <label>Last Name *</label>
-        <input type="text" id="s1-lname" placeholder="Smith">
-      </div>
+      <div class="form-group"><label for="s1-fname">{{t.estimate.s1.fname}}</label><input type="text" id="s1-fname" autocomplete="given-name" placeholder="John"></div>
+      <div class="form-group"><label for="s1-lname">{{t.estimate.s1.lname}}</label><input type="text" id="s1-lname" autocomplete="family-name" placeholder="Smith"></div>
     </div>
     <div class="form-row">
-      <div class="form-group">
-        <label>Phone Number *</label>
-        <input type="tel" id="s1-phone" placeholder="(435) 000-0000">
-      </div>
-      <div class="form-group">
-        <label>Email Address</label>
-        <input type="email" id="s1-email" placeholder="john@email.com">
-      </div>
+      <div class="form-group"><label for="s1-phone">{{t.estimate.s1.phone}}</label><input type="tel" id="s1-phone" autocomplete="tel" placeholder="(385) 000-0000"></div>
+      <div class="form-group"><label for="s1-email">{{t.estimate.s1.email}}</label><input type="email" id="s1-email" autocomplete="email" placeholder="john@email.com"></div>
     </div>
-    <div class="form-group">
-      <label>Property Address *</label>
-      <input type="text" id="s1-address" placeholder="123 Main St, St. George, UT">
-    </div>
+    <div class="form-group"><label for="s1-address">{{t.estimate.s1.address}}</label><input type="text" id="s1-address" autocomplete="street-address" placeholder="{{t.estimate.s1.addressPh}}"></div>
     <div class="form-row">
       <div class="form-group">
-        <label>Property Type *</label>
+        <label for="s1-proptype">{{t.estimate.s1.propType}}</label>
         <select id="s1-proptype">
-          <option value="">Select type</option>
-          <option>Single Family Home</option>
-          <option>Condo / Townhome</option>
-          <option>Apartment</option>
-          <option>Commercial Space</option>
-          <option>New Construction</option>
-          <option>Other</option>
+          <option value="">{{t.estimate.s1.selectType}}</option>
+          <option value="Single Family Home">{{t.estimate.s1.ptHouse}}</option>
+          <option value="Condo / Townhome">{{t.estimate.s1.ptCondo}}</option>
+          <option value="Apartment">{{t.estimate.s1.ptApartment}}</option>
+          <option value="Commercial Space">{{t.estimate.s1.ptCommercial}}</option>
+          <option value="New Construction">{{t.estimate.s1.ptNew}}</option>
+          <option value="Other">{{t.estimate.s1.ptOther}}</option>
         </select>
       </div>
       <div class="form-group">
-        <label>Preferred Contact Method</label>
+        <label for="s1-contact-pref">{{t.estimate.s1.contactPref}}</label>
         <select id="s1-contact-pref">
-          <option value="">No preference</option>
-          <option>Phone Call</option>
-          <option>Text / SMS</option>
-          <option>WhatsApp</option>
-          <option>Email</option>
+          <option value="">{{t.estimate.s1.noPref}}</option>
+          <option value="Phone Call">{{t.estimate.s1.cpCall}}</option>
+          <option value="Text / SMS">{{t.estimate.s1.cpText}}</option>
+          <option value="WhatsApp">WhatsApp</option>
+          <option value="Email">{{t.estimate.s1.cpEmail}}</option>
         </select>
       </div>
     </div>
     <div class="step-nav">
       <span></span>
-      <button class="btn-next" onclick="goStep(2)">Continue → Services</button>
+      <button class="btn-next" type="button" onclick="goStep(2)">{{t.estimate.nav.toServices}}</button>
     </div>
   </div>
 
-  <!-- STEP 2 — SERVICES -->
+  <!-- PASO 2 — SERVICIOS -->
   <div class="step-panel" id="panel-2">
     <div class="step-header">
-      <p class="step-number">Step 2 of 5</p>
-      <h2 class="step-title">What flooring do you need?</h2>
-      <p class="step-subtitle">Select all that apply — you can choose multiple services.</p>
+      <p class="step-number">{{t.estimate.s2.num}}</p>
+      <h2 class="step-title">{{t.estimate.s2.title}}</h2>
+      <p class="step-subtitle">{{t.estimate.s2.sub}}</p>
     </div>
     <div class="service-grid" id="service-grid">
-      <label class="service-option">
-        <input type="checkbox" value="LVP / Luxury Vinyl Plank">
-        <div class="service-icon-lg">◼</div>
-        <div class="service-name">LVP / Luxury Vinyl Plank</div>
-        <div class="service-hint">Waterproof, modern, durable</div>
-      </label>
-      <label class="service-option">
-        <input type="checkbox" value="Hardwood">
-        <div class="service-icon-lg">🪵</div>
-        <div class="service-name">Hardwood</div>
-        <div class="service-hint">Classic solid or engineered wood</div>
-      </label>
-      <label class="service-option">
-        <input type="checkbox" value="Laminate">
-        <div class="service-icon-lg">▦</div>
-        <div class="service-name">Laminate</div>
-        <div class="service-hint">Affordable wood-look option</div>
-      </label>
-      <label class="service-option">
-        <input type="checkbox" value="Carpet">
-        <div class="service-icon-lg">🧶</div>
-        <div class="service-name">Carpet</div>
-        <div class="service-hint">Bedrooms, stairs, living areas</div>
-      </label>
-      <label class="service-option">
-        <input type="checkbox" value="Floor Removal / Demo">
-        <div class="service-icon-lg">🔨</div>
-        <div class="service-name">Floor Removal / Demo</div>
-        <div class="service-hint">Remove existing flooring first</div>
-      </label>
-      <label class="service-option">
-        <input type="checkbox" value="Not sure — need recommendation">
-        <div class="service-icon-lg">💬</div>
-        <div class="service-name">Not sure yet</div>
-        <div class="service-hint">We'll help you choose</div>
-      </label>
+      <label class="service-option"><input type="checkbox" value="LVP / Luxury Vinyl Plank"><div class="service-icon-lg" aria-hidden="true">◼</div><div class="service-name-opt">{{t.estimate.s2.lvp}}</div><div class="service-hint">{{t.estimate.s2.lvpHint}}</div></label>
+      <label class="service-option"><input type="checkbox" value="Hardwood"><div class="service-icon-lg" aria-hidden="true">🪵</div><div class="service-name-opt">{{t.estimate.s2.hardwood}}</div><div class="service-hint">{{t.estimate.s2.hardwoodHint}}</div></label>
+      <label class="service-option"><input type="checkbox" value="Laminate"><div class="service-icon-lg" aria-hidden="true">▦</div><div class="service-name-opt">{{t.estimate.s2.laminate}}</div><div class="service-hint">{{t.estimate.s2.laminateHint}}</div></label>
+      <label class="service-option"><input type="checkbox" value="Carpet"><div class="service-icon-lg" aria-hidden="true">🧶</div><div class="service-name-opt">{{t.estimate.s2.carpet}}</div><div class="service-hint">{{t.estimate.s2.carpetHint}}</div></label>
+      <label class="service-option"><input type="checkbox" value="Floor Removal / Demo"><div class="service-icon-lg" aria-hidden="true">🔨</div><div class="service-name-opt">{{t.estimate.s2.removal}}</div><div class="service-hint">{{t.estimate.s2.removalHint}}</div></label>
+      <label class="service-option"><input type="checkbox" value="Not sure — need recommendation"><div class="service-icon-lg" aria-hidden="true">💬</div><div class="service-name-opt">{{t.estimate.s2.notSure}}</div><div class="service-hint">{{t.estimate.s2.notSureHint}}</div></label>
     </div>
     <div class="form-group" style="margin-top:1.5rem">
-      <label>Current Flooring (what's there now?)</label>
+      <label for="s2-current">{{t.estimate.s2.current}}</label>
       <select id="s2-current">
-        <option value="">Select current flooring</option>
-        <option>Carpet</option>
-        <option>Hardwood</option>
-        <option>Tile / Ceramic</option>
-        <option>Vinyl / LVP</option>
-        <option>Concrete / Subfloor</option>
-        <option>Laminate</option>
-        <option>Mixed / Multiple</option>
-        <option>Not sure</option>
+        <option value="">{{t.estimate.s2.selectCurrent}}</option>
+        <option value="Carpet">{{t.estimate.s2.cCarpet}}</option>
+        <option value="Hardwood">{{t.estimate.s2.cHardwood}}</option>
+        <option value="Tile / Ceramic">{{t.estimate.s2.cTile}}</option>
+        <option value="Vinyl / LVP">{{t.estimate.s2.cVinyl}}</option>
+        <option value="Concrete / Subfloor">{{t.estimate.s2.cConcrete}}</option>
+        <option value="Laminate">{{t.estimate.s2.cLaminate}}</option>
+        <option value="Mixed / Multiple">{{t.estimate.s2.cMixed}}</option>
+        <option value="Not sure">{{t.estimate.s2.cNotSure}}</option>
       </select>
     </div>
     <div class="form-group">
-      <label>When do you want to start?</label>
+      <label for="s2-timeline">{{t.estimate.s2.timeline}}</label>
       <select id="s2-timeline">
-        <option value="">Select timeline</option>
-        <option>As soon as possible</option>
-        <option>Within 2 weeks</option>
-        <option>Within 1 month</option>
-        <option>1–3 months</option>
-        <option>Just getting quotes</option>
+        <option value="">{{t.estimate.s2.selectTimeline}}</option>
+        <option value="As soon as possible">{{t.estimate.s2.tAsap}}</option>
+        <option value="Within 2 weeks">{{t.estimate.s2.t2w}}</option>
+        <option value="Within 1 month">{{t.estimate.s2.t1m}}</option>
+        <option value="1–3 months">{{t.estimate.s2.t3m}}</option>
+        <option value="Just getting quotes">{{t.estimate.s2.tQuotes}}</option>
       </select>
     </div>
     <div class="step-nav">
-      <button class="btn-back" onclick="goStep(1)">← Back</button>
-      <button class="btn-next" onclick="goStep(3)">Continue → Measurements</button>
+      <button class="btn-back" type="button" onclick="goStep(1)">{{t.estimate.nav.back}}</button>
+      <button class="btn-next" type="button" onclick="goStep(3)">{{t.estimate.nav.toMeasurements}}</button>
     </div>
   </div>
 
-  <!-- STEP 3 — MEASUREMENTS -->
+  <!-- PASO 3 — MEDIDAS -->
   <div class="step-panel" id="panel-3">
     <div class="step-header">
-      <p class="step-number">Step 3 of 5</p>
-      <h2 class="step-title">Rooms & measurements</h2>
-      <p class="step-subtitle">Add each room or area. Approximate measurements are fine — we'll verify on-site.</p>
+      <p class="step-number">{{t.estimate.s3.num}}</p>
+      <h2 class="step-title">{{t.estimate.s3.title}}</h2>
+      <p class="step-subtitle">{{t.estimate.s3.sub}}</p>
     </div>
     <div class="room-builder" id="room-builder"></div>
-    <button class="add-room-btn" onclick="addRoom()">+ Add Another Room</button>
+    <button class="add-room-btn" type="button" onclick="addRoom()">{{t.estimate.s3.addRoom}}</button>
     <div class="sqft-total">
-      <span>Estimated Total</span>
-      <strong id="sqft-display">0 sq ft</strong>
+      <span>{{t.estimate.s3.total}}</span>
+      <strong id="sqft-display">0</strong>
     </div>
     <div class="form-group" style="margin-top:1.5rem">
-      <label>Additional Notes about the Space</label>
-      <textarea id="s3-notes" placeholder="e.g. stairs included, uneven subfloor, tight hallways, obstacles to work around..."></textarea>
+      <label for="s3-notes">{{t.estimate.s3.notes}}</label>
+      <textarea id="s3-notes" placeholder="{{t.estimate.s3.notesPh}}"></textarea>
     </div>
     <div class="step-nav">
-      <button class="btn-back" onclick="goStep(2)">← Back</button>
-      <button class="btn-next" onclick="goStep(4)">Continue → Photos</button>
+      <button class="btn-back" type="button" onclick="goStep(2)">{{t.estimate.nav.back}}</button>
+      <button class="btn-next" type="button" onclick="goStep(4)">{{t.estimate.nav.toPhotos}}</button>
     </div>
   </div>
 
-  <!-- STEP 4 — PHOTOS -->
+  <!-- PASO 4 — FOTOS -->
   <div class="step-panel" id="panel-4">
     <div class="step-header">
-      <p class="step-number">Step 4 of 5</p>
-      <h2 class="step-title">Photos of your space</h2>
-      <p class="step-subtitle">Optional but helpful — photos help us give you a more accurate quote. Current flooring, room layout, any damage or special areas.</p>
+      <p class="step-number">{{t.estimate.s4.num}}</p>
+      <h2 class="step-title">{{t.estimate.s4.title}}</h2>
+      <p class="step-subtitle">{{t.estimate.s4.sub}}</p>
     </div>
     <div class="upload-zone" id="upload-zone">
-      <input type="file" id="photo-input" accept="image/*" multiple>
-      <div class="upload-icon">📷</div>
-      <div class="upload-title">Tap to add photos</div>
-      <div class="upload-hint">JPG, PNG up to 10MB each — any number of photos</div>
+      <input type="file" id="photo-input" accept="image/*" multiple aria-label="{{t.estimate.s4.tap}}">
+      <div class="upload-icon" aria-hidden="true">📷</div>
+      <div class="upload-title">{{t.estimate.s4.tap}}</div>
+      <div class="upload-hint">{{t.estimate.s4.hint}}</div>
     </div>
     <div class="photo-previews" id="photo-previews"></div>
+    <p class="upload-note">{{t.estimate.s4.note}}</p>
     <div class="form-group" style="margin-top:1.5rem">
-      <label>Anything else we should know?</label>
-      <textarea id="s4-notes" placeholder="e.g. pet damage, water stains, specific style preferences, HOA requirements..."></textarea>
+      <label for="s4-notes">{{t.estimate.s4.more}}</label>
+      <textarea id="s4-notes" placeholder="{{t.estimate.s4.morePh}}"></textarea>
     </div>
     <div class="step-nav">
-      <button class="btn-back" onclick="goStep(3)">← Back</button>
-      <button class="btn-next" onclick="goStep(5)">Continue → Review</button>
+      <button class="btn-back" type="button" onclick="goStep(3)">{{t.estimate.nav.back}}</button>
+      <button class="btn-next" type="button" onclick="goStep(5)">{{t.estimate.nav.toReview}}</button>
     </div>
   </div>
 
-  <!-- STEP 5 — REVIEW -->
+  <!-- PASO 5 — REVISAR -->
   <div class="step-panel" id="panel-5">
     <div class="step-header">
-      <p class="step-number">Step 5 of 5</p>
-      <h2 class="step-title">Review & submit</h2>
-      <p class="step-subtitle">Double-check your info before sending. We'll review everything and contact you within 24 hours.</p>
+      <p class="step-number">{{t.estimate.s5.num}}</p>
+      <h2 class="step-title">{{t.estimate.s5.title}}</h2>
+      <p class="step-subtitle">{{t.estimate.s5.sub}}</p>
     </div>
     <div class="summary-box">
-      <p class="summary-title">Your Estimate Summary</p>
+      <p class="summary-title">{{t.estimate.s5.summary}}</p>
       <div class="summary-grid" id="summary-grid"></div>
     </div>
     <div class="form-group">
-      <label>Anything else to add? (Optional)</label>
-      <textarea id="s5-final" placeholder="Any final questions, special requests, or details we should know..."></textarea>
+      <label for="s5-final">{{t.estimate.s5.final}}</label>
+      <textarea id="s5-final" placeholder="{{t.estimate.s5.finalPh}}"></textarea>
     </div>
     <div class="step-nav">
-      <button class="btn-back" onclick="goStep(4)">← Back</button>
-      <button class="btn-submit" id="submit-btn" onclick="submitForm()">
+      <button class="btn-back" type="button" onclick="goStep(4)">{{t.estimate.nav.back}}</button>
+      <button class="btn-submit" type="button" id="submit-btn" onclick="submitForm()">
         <span class="spinner" id="submit-spinner"></span>
-        <span id="submit-label">🚀 Send My Estimate Request</span>
+        <span id="submit-label">{{t.estimate.js.send}}</span>
       </button>
     </div>
   </div>
 
-</div><!-- end estimate-wrap -->
+</div>

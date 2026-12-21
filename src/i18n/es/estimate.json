@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Estimado gratis — ORM Flooring & Services LLC",
+    "description": "Pide un estimado gratis a ORM Flooring & Services LLC. Instalación de madera, LVP, laminado y alfombra en todo Utah."
+  },
+  "header": {
+    "eyebrow": "100% gratis — sin compromiso",
+    "title": "Pide tu <em>estimado</em> gratis",
+    "desc": "Llena el formulario y te respondemos en menos de 24 horas con una cotización detallada. Sin presión ni cargos escondidos — solo precios honestos.",
+    "p1": "Respuesta en menos de 24 horas", "p1Sub": "Normalmente el mismo día",
+    "p2": "Precios claros", "p2Sub": "Nunca hay cargos escondidos",
+    "p3": "Cotizaciones precisas", "p3Sub": "Según tus medidas exactas",
+    "p4": "Licenciados y asegurados", "p4Sub": "Contratista con licencia en Utah"
+  },
+  "steps": { "s1": "Contacto", "s2": "Servicios", "s3": "Medidas", "s4": "Fotos", "s5": "Revisar" },
+  "nav": { "back": "← Atrás", "toServices": "Seguir → Servicios", "toMeasurements": "Seguir → Medidas", "toPhotos": "Seguir → Fotos", "toReview": "Seguir → Revisar" },
+  "s1": {
+    "num": "Paso 1 de 5", "title": "Tus datos de contacto", "sub": "Los usamos para enviarte la cotización y agendar la visita a tu casa.",
+    "fname": "Nombre *", "lname": "Apellido *", "phone": "Teléfono *", "email": "Correo electrónico",
+    "address": "Dirección de la propiedad *", "addressPh": "123 Main St, West Valley City, UT",
+    "propType": "Tipo de propiedad *", "selectType": "Selecciona el tipo",
+    "ptHouse": "Casa", "ptCondo": "Condominio / Townhome", "ptApartment": "Apartamento", "ptCommercial": "Local comercial", "ptNew": "Construcción nueva", "ptOther": "Otro",
+    "contactPref": "¿Cómo prefieres que te contactemos?", "noPref": "Me da igual",
+    "cpCall": "Llamada", "cpText": "Mensaje de texto", "cpEmail": "Correo"
+  },
+  "s2": {
+    "num": "Paso 2 de 5", "title": "¿Qué tipo de piso necesitas?", "sub": "Marca todo lo que aplique — puedes escoger varios servicios.",
+    "lvp": "LVP / Vinil de lujo", "lvpHint": "A prueba de agua, moderno y resistente",
+    "hardwood": "Madera (Hardwood)", "hardwoodHint": "Madera sólida o de ingeniería",
+    "laminate": "Laminado", "laminateHint": "Look de madera a buen precio",
+    "carpet": "Alfombra", "carpetHint": "Cuartos, escaleras, salas",
+    "removal": "Quitar piso viejo / Demolición", "removalHint": "Retirar el piso actual primero",
+    "notSure": "Todavía no sé", "notSureHint": "Te ayudamos a escoger",
+    "current": "Piso actual (¿qué hay ahora?)", "selectCurrent": "Selecciona el piso actual",
+    "cCarpet": "Alfombra", "cHardwood": "Madera", "cTile": "Cerámica / Loseta", "cVinyl": "Vinil / LVP", "cConcrete": "Concreto / Subpiso", "cLaminate": "Laminado", "cMixed": "Varios tipos", "cNotSure": "No sé",
+    "timeline": "¿Cuándo quieres empezar?", "selectTimeline": "Selecciona una fecha",
+    "tAsap": "Lo antes posible", "t2w": "En 2 semanas", "t1m": "En 1 mes", "t3m": "En 1 a 3 meses", "tQuotes": "Solo estoy cotizando"
+  },
+  "s3": {
+    "num": "Paso 3 de 5", "title": "Cuartos y medidas", "sub": "Agrega cada cuarto o área. Medidas aproximadas están bien — las verificamos en persona.",
+    "addRoom": "+ Agregar otro cuarto", "total": "Total aproximado",
+    "notes": "Notas sobre el espacio", "notesPh": "Ej. incluye escaleras, subpiso desnivelado, pasillos angostos, obstáculos..."
+  },
+  "s4": {
+    "num": "Paso 4 de 5", "title": "Fotos de tu espacio",
+    "sub": "Opcional pero muy útil — con fotos te damos un precio más exacto. El piso actual, la forma del cuarto, daños o áreas especiales.",
+    "tap": "Toca para agregar fotos", "hint": "JPG o PNG — las que quieras",
+    "note": "Cuando envíes el formulario, te pediremos que nos mandes estas fotos por WhatsApp para recibirlas con buena calidad.",
+    "more": "¿Algo más que debamos saber?", "morePh": "Ej. daños de mascotas, manchas de agua, estilo que te gusta, reglas del HOA..."
+  },
+  "s5": {
+    "num": "Paso 5 de 5", "title": "Revisa y envía", "sub": "Revisa tus datos antes de enviar. Revisamos todo y te contactamos en menos de 24 horas.",
+    "summary": "Resumen de tu estimado", "final": "¿Algo más? (Opcional)", "finalPh": "Preguntas, pedidos especiales o detalles que debamos saber..."
+  },
+  "js": {
+    "send": "🚀 Enviar mi solicitud", "sending": "Enviando...",
+    "needService": "Escoge al menos un servicio.", "needRoom": "Agrega al menos un cuarto.",
+    "roomArea": "Cuarto / Área", "selectRoom": "Selecciona", "length": "Largo (pies)", "width": "Ancho (pies)", "remove": "Quitar cuarto", "room": "Cuarto",
+    "rooms": {
+      "Living Room": "Sala", "Bedroom": "Cuarto", "Master Bedroom": "Cuarto principal", "Kitchen": "Cocina",
+      "Hallway": "Pasillo", "Dining Room": "Comedor", "Bathroom": "Baño", "Stairs": "Escaleras",
+      "Office": "Oficina", "Basement": "Sótano", "Whole House": "Toda la casa", "Other": "Otro"
+    },
+    "sqft": "pies²", "removePhoto": "Quitar foto",
+    "sum": { "name": "Nombre", "phone": "Teléfono", "address": "Dirección", "propType": "Tipo de propiedad", "services": "Servicios", "current": "Piso actual", "timeline": "Fecha", "sqft": "Total pies²", "rooms": "Cuartos", "photos": "Fotos" },
+    "photosCount": "{n} seleccionada(s)",
+    "doneTitle": "¡Solicitud enviada!",
+    "doneText": "¡Gracias, {name}! Recibimos tu solicitud y te respondemos en menos de 24 horas — normalmente el mismo día.",
+    "donePhotos": "Mándanos por WhatsApp las {n} foto(s) que escogiste — toca el botón verde de abajo.",
+    "doneQuestions": "¿Preguntas? Llámanos o escríbenos.",
+    "call": "📞 Llamar al (385) 955-7472", "whatsapp": "💬 WhatsApp", "sendPhotos": "📷 Enviar fotos por WhatsApp",
+    "waPhotosMsg": "¡Hola! Acabo de pedir un estimado en ormflooring.com ({name}). Aquí van las fotos de mi espacio:",
+    "error": "Algo salió mal. Llámanos al (385) 955-7472 o escríbenos por WhatsApp."
+  }
+}

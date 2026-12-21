@@ -20,7 +20,12 @@
 //    {{page.title}}       dato del encabezado (front matter) de la página
 //    {{asset:js/main.js}} ruta final con hash de un archivo CSS/JS
 //    {{current:gallery}}  agrega aria-current="page" si es la página activa
-//  Si una variable no existe, el build FALLA (así no se publica un error).
+//    {{url:estimate}}     enlace a otra página en el idioma actual
+//                         (/es/estimate.html si existe en español)
+//    {{json:t.estimate.js}} objeto como JSON (textos para el JavaScript)
+//    {{img:900:/images/x.jpg}} foto optimizada (Netlify Image CDN) a 900px
+//  Si una variable no existe, o si un texto existe en inglés y no en
+//  español (o al revés), el build FALLA (así no se publica un error).
 // ─────────────────────────────────────────────────────────────
 'use strict';
 const fs = require('fs');
@@ -108,31 +113,129 @@ function render(tpl, ctx, where) {
       return ctx.assets[key];
     }
     if (expr.startsWith('current:')) return ctx.page.nav === expr.slice(8) ? ' aria-current="page"' : '';
+    if (expr.startsWith('url:')) {
+      const name = expr.slice(4);
+      const langs = ctx.pages[name];
+      if (!langs) throw new Error(`[${where}] página no encontrada: ${name}`);
+      return pathFor(name, langs.includes(ctx.lang) ? ctx.lang : 'en');
+    }
+    if (expr.startsWith('img:')) { // {{img:900:/images/foto.jpg}} → foto optimizada a 900px de ancho
+      const [, width, src] = expr.match(/^img:(\d+):(.+)$/) || [];
+      if (!src || !fs.existsSync(path.join(ROOT, src))) throw new Error(`[${where}] imagen no encontrada: ${expr}`);
+      return img(src, width);
+    }
+    if (expr.startsWith('json:')) {
+      const val = lookup(ctx, expr.slice(5));
+      if (val === undefined) throw new Error(`[${where}] variable no definida: {{${expr}}}`);
+      return JSON.stringify(val).replace(/</g, '\\u003c');
+    }
     const val = lookup(ctx, expr);
     if (val === undefined) throw new Error(`[${where}] variable no definida: {{${expr}}}`);
     return val;
   });
 }
 
+// ─── IMÁGENES ───
+// Lee ancho/alto de JPEG, PNG o WebP sin dependencias (evita saltos de diseño).
+function imageSize(file) {
+  const b = fs.readFileSync(file);
+  if (b.readUInt32BE(0) === 0x89504e47) return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
+  if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+    const kind = b.toString('ascii', 12, 16);
+    if (kind === 'VP8X') return { width: 1 + b.readUIntLE(24, 3), height: 1 + b.readUIntLE(27, 3) };
+    if (kind === 'VP8 ') return { width: b.readUInt16LE(26) & 0x3fff, height: b.readUInt16LE(28) & 0x3fff };
+    if (kind === 'VP8L') { const n = b.readUInt32LE(21); return { width: 1 + (n & 0x3fff), height: 1 + ((n >> 14) & 0x3fff) }; }
+  }
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    let i = 2;
+    while (i < b.length) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const marker = b[i + 1];
+      const len = b.readUInt16BE(i + 2);
+      if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
+        return { width: b.readUInt16BE(i + 7), height: b.readUInt16BE(i + 5) };
+      }
+      i += 2 + len;
+    }
+  }
+  return null;
+}
+
+// En Netlify las fotos pasan por su Image CDN (redimensiona y convierte a WebP/AVIF).
+// En local se usan los archivos tal cual.
+const ON_NETLIFY = process.env.NETLIFY === 'true';
+function img(src, width) {
+  return ON_NETLIFY ? `/.netlify/images?url=${encodeURIComponent(src)}&amp;w=${width}` : src;
+}
+
 // ─── BLOQUES GENERADOS ───
-function galleryItems(gallery) {
+const GALLERY_CATEGORIES = ['lvp', 'hardwood', 'laminate', 'carpet'];
+
+function loadGallery() {
+  const { photos } = readJSON(path.join(SRC, 'data/gallery.json'));
+  return photos.map((p, i) => {
+    const file = path.join(ROOT, p.image);
+    if (!fs.existsSync(file)) throw new Error(`gallery.json: no existe la foto ${p.image} (foto #${i + 1})`);
+    if (!GALLERY_CATEGORIES.includes(p.category)) throw new Error(`gallery.json: categoría inválida "${p.category}" en ${p.image}`);
+    return { ...p, size: imageSize(file) };
+  });
+}
+
+function galleryItems(gallery, t, lang) {
   return gallery.map(p => {
-    const src = `/images/gallery/${p.file}`;
-    const tag = p.category === 'lvp' ? 'LVP / Vinyl' : 'Hardwood';
-    return `<button class="gallery-item" type="button" data-category="${p.category}" data-full="${src}" data-label="${escapeHtml(p.label)}">
-      <img src="${src}" alt="${escapeHtml(p.label)}" width="${p.width}" height="${p.height}" loading="lazy">
-      <span class="gallery-overlay"><span><span class="gallery-cat-tag">${tag}</span><span class="gallery-label">${escapeHtml(p.label)}</span></span></span>
+    const label = escapeHtml((lang === 'es' && p.label_es) || p.label);
+    const dims = p.size ? ` width="${p.size.width}" height="${p.size.height}"` : '';
+    const srcset = ON_NETLIFY ? ` srcset="${img(p.image, 480)} 480w, ${img(p.image, 900)} 900w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"` : '';
+    return `<button class="gallery-item" type="button" data-category="${p.category}" data-full="${img(p.image, 1600)}" data-label="${label}">
+      <img src="${img(p.image, 900)}"${srcset} alt="${label}"${dims} loading="lazy" decoding="async">
+      <span class="gallery-overlay"><span><span class="gallery-cat-tag">${t.gallery.filter[p.category]}</span><span class="gallery-label">${label}</span></span></span>
     </button>`;
   }).join('\n    ');
+}
+
+function galleryFilters(gallery, t) {
+  const used = GALLERY_CATEGORIES.filter(c => gallery.some(p => p.category === c));
+  return [`<button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">${t.gallery.filter.all}</button>`,
+    ...used.map(c => `<button class="filter-btn" type="button" data-filter="${c}" aria-pressed="false">${t.gallery.filter[c]}</button>`)].join('\n  ');
 }
 
 function outPath(name, lang) {
   const prefix = lang === 'en' ? '' : `${lang}/`;
   return name === 'index' ? `${prefix}index.html` : `${prefix}${name}.html`;
 }
+function pathFor(name, lang) {
+  return '/' + outPath(name, lang).replace(/index\.html$/, '');
+}
 function urlFor(site, name, lang) {
-  const p = outPath(name, lang).replace(/index\.html$/, '');
-  return `${site.url}/${p}`;
+  return site.url + pathFor(name, lang);
+}
+
+// ─── TRADUCCIONES ───
+// src/i18n/<idioma>/common.json → t.nav, t.footer…   home.json → t.home…
+function loadDictionaries() {
+  const dict = {};
+  for (const lang of Object.keys(LANGS)) {
+    const dir = path.join(SRC, 'i18n', lang);
+    dict[lang] = {};
+    for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+      const data = readJSON(path.join(dir, f));
+      const ns = path.basename(f, '.json');
+      if (ns === 'common') Object.assign(dict[lang], data);
+      else dict[lang][ns] = data;
+    }
+  }
+  // Mismas claves en todos los idiomas
+  const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>
+    v && typeof v === 'object' && !Array.isArray(v) ? keys(v, `${p}${k}.`) : [`${p}${k}`]);
+  const [base, ...others] = Object.keys(LANGS);
+  const baseKeys = new Set(keys(dict[base]));
+  for (const lang of others) {
+    const k = new Set(keys(dict[lang]));
+    const missing = [...baseKeys].filter(x => !k.has(x)).map(x => `falta en ${lang}: ${x}`);
+    const extra = [...k].filter(x => !baseKeys.has(x)).map(x => `falta en ${base}: ${x}`);
+    if (missing.length || extra.length) throw new Error('Traducciones incompletas:\n  ' + [...missing, ...extra].join('\n  '));
+  }
+  return dict;
 }
 
 // ─── BUILD ───
@@ -141,8 +244,8 @@ function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
 
   const site = readJSON(path.join(SRC, 'data/site.json'));
-  const gallery = readJSON(path.join(SRC, 'data/gallery.json'));
-  const dict = Object.fromEntries(Object.keys(LANGS).map(l => [l, readJSON(path.join(SRC, `i18n/${l}.json`))]));
+  const gallery = loadGallery();
+  const dict = loadDictionaries();
   const layout = read(path.join(SRC, 'layouts/base.html'));
 
   copyDir(path.join(ROOT, 'static'), DIST);
@@ -151,24 +254,26 @@ function build() {
 
   const sitemap = [];
   const pageFiles = fs.readdirSync(path.join(SRC, 'pages')).filter(f => f.endsWith('.html'));
+  const parsed = Object.fromEntries(pageFiles.map(f => [path.basename(f, '.html'), parsePage(path.join(SRC, 'pages', f))]));
+  const pages = Object.fromEntries(Object.entries(parsed).map(([n, p]) => [n, p.meta.langs || ['en']]));
 
   for (const file of pageFiles) {
     const name = path.basename(file, '.html');
-    const { meta, body } = parsePage(path.join(SRC, 'pages', file));
-    const langs = meta.langs || ['en'];
+    const { meta, body } = parsed[name];
+    const langs = pages[name];
 
     for (const lang of langs) {
       const where = `${file} (${lang})`;
       const ctx = {
-        site, assets, lang,
+        site, assets, lang, pages,
         t: dict[lang],
         home: LANGS[lang].prefix,
         year: new Date().getFullYear(),
         ogLocale: LANGS[lang].locale,
         canonical: urlFor(site, name, lang),
-        galleryItems: galleryItems(gallery),
         galleryCount: gallery.length,
         serviceAreaChips: site.serviceAreas.map(a => `<li>${escapeHtml(a)}</li>`).join(''),
+        serviceAreaTags: site.serviceAreas.map(a => `<li class="area-tag">${escapeHtml(a)}</li>`).join(''),
         page: {},
       };
       // Front matter: los valores también pueden usar {{t.x}} o {{site.x}}
@@ -181,9 +286,17 @@ function build() {
         : '';
       ctx.langSwitch = langs.length > 1
         ? `<nav class="lang-switch" aria-label="${ctx.t.a11y.language}">${langs.map(l =>
-            `<a href="${urlFor(site, name, l).replace(site.url, '')}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('')}</nav>`
+            `<a href="${pathFor(name, l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('')}</nav>`
         : '';
+      ctx.galleryItems = galleryItems(gallery, ctx.t, lang);
+      ctx.galleryFilters = galleryFilters(gallery, ctx.t);
       ctx.headExtra = ctx.page.headExtra || '';
+      ctx.pageText = '';
+      if (meta.jsText) {
+        const text = lookup(ctx, meta.jsText);
+        if (text === undefined) throw new Error(`[${where}] jsText no encontrado: ${meta.jsText}`);
+        ctx.pageText = `<script type="application/json" id="page-text">${JSON.stringify(text).replace(/</g, '\\u003c')}</script>`;
+      }
       ctx.pageScripts = (meta.scripts || []).map(s => {
         if (!assets[s]) throw new Error(`[${where}] script no encontrado: ${s}`);
         return `<script src="${assets[s]}" defer></script>`;
@@ -215,6 +328,7 @@ function checkLinks() {
   for (const file of walk(DIST).filter(f => f.endsWith('.html'))) {
     const html = read(file);
     for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+      if (url.startsWith('/.netlify/')) continue;
       let target = path.join(DIST, url);
       if (url.endsWith('/')) target = path.join(target, 'index.html');
       if (!fs.existsSync(target)) broken.push(`${path.relative(DIST, file)} → ${url}`);
@@ -231,7 +345,7 @@ function safeBuild() {
 if (process.argv.includes('--watch')) {
   safeBuild();
   let timer;
-  for (const dir of ['src', 'css', 'js', 'images', 'static']) {
+  for (const dir of ['src', 'css', 'js', 'images', 'static'].filter(d => fs.existsSync(path.join(ROOT, d)))) {
     fs.watch(path.join(ROOT, dir), { recursive: true }, () => {
       clearTimeout(timer);
       timer = setTimeout(safeBuild, 100);

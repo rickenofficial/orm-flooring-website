@@ -1,7 +1,9 @@
 // gallery.html — filtros y visor de fotos.
-// Las fotos vienen en el HTML (generado por build.js desde src/data/gallery.json),
+// Las fotos vienen en el HTML (build.js las genera desde src/data/gallery.json,
+// que se edita desde el panel /admin),
 // así Google las ve y la página carga sin esperar a JavaScript.
 (function () {
+  const T = JSON.parse(document.getElementById('page-text').textContent);
   const grid = document.getElementById('gallery-grid');
   const count = document.getElementById('gallery-count');
   const items = Array.from(grid.querySelectorAll('.gallery-item'));
@@ -14,6 +16,9 @@
   let index = 0;
   let lastFocus = null;
 
+  const setCount = n => { count.textContent = n === 1 ? T.countOne : T.count.replace('{n}', n); };
+  setCount(items.length);
+
   // ─── FILTROS ───
   filters.forEach(btn => btn.addEventListener('click', () => {
     const f = btn.dataset.filter;
@@ -23,7 +28,7 @@
     });
     items.forEach(it => { it.hidden = f !== 'all' && it.dataset.category !== f; });
     visible = items.filter(it => !it.hidden);
-    count.textContent = `Showing ${visible.length} project${visible.length !== 1 ? 's' : ''}`;
+    setCount(visible.length);
   }));
 
   // ─── VISOR (LIGHTBOX) ───

@@ -28,3 +28,5 @@
 
 /* Casillas: no heredar el estilo de los campos de texto */
 .form-group input[type="checkbox"],.checkbox-label input[type="checkbox"]{-webkit-appearance:auto;appearance:auto;width:16px;height:16px;padding:0;flex:none;border-radius:2px}
+fieldset.form-group{border:0;min-width:0}
+.form-legend{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray);margin-bottom:0.5rem;font-weight:500;padding:0}

@@ -1,81 +1,81 @@
 ---
-title: Contact — ORM Flooring &amp; Services LLC
-description: Contact ORM Flooring. Call (385) 955-7472 or request a free estimate online.
+title: {{t.contact.meta.title}}
+description: {{t.contact.meta.description}}
+langs: ["en", "es"]
 nav: contact
 scripts: ["js/pages/contact.js"]
+jsText: t.contact.js
 ---
 <div class="page-header">
   <div class="page-header-left">
-    <p class="page-eyebrow">Get In Touch</p>
-    <h1 class="page-title">Let's talk about your <em>floors</em></h1>
+    <p class="page-eyebrow">{{t.contact.header.eyebrow}}</p>
+    <h1 class="page-title">{{t.contact.header.title}}</h1>
   </div>
   <div class="page-header-right">
-    <p class="page-desc">Fill out the form and we'll get back to you within 24 hours. Free estimates always included.</p>
+    <p class="page-desc">{{t.contact.header.desc}}</p>
   </div>
 </div>
+
 <div class="contact-section">
   <div class="contact-info">
     <div class="info-block">
-      <h3>Reach us directly</h3>
-      <div class="info-item"><div class="info-icon">📞</div><div class="info-text"><strong>Phone</strong><a href="tel:+13859557472">(385) 955-7472</a></div></div>
-      <div class="info-item"><div class="info-icon">💬</div><div class="info-text"><strong>WhatsApp</strong><a href="{{site.whatsapp}}" target="_blank" rel="noopener">Message us on WhatsApp</a></div></div>
-      <div class="info-item"><div class="info-icon">📧</div><div class="info-text"><strong>Email</strong><a href="mailto:info@ormflooring.com">info@ormflooring.com</a></div></div>
-      <div class="info-item"><div class="info-icon">📍</div><div class="info-text"><strong>Service Area</strong><span>All of Utah — we come to you</span></div></div>
+      <h2 class="info-title">{{t.contact.info.title}}</h2>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📞</div><div class="info-text"><strong>{{t.contact.info.phone}}</strong><a href="{{site.phoneHref}}">{{site.phone}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">💬</div><div class="info-text"><strong>WhatsApp</strong><a href="{{site.whatsapp}}" target="_blank" rel="noopener">{{t.contact.info.whatsappText}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📧</div><div class="info-text"><strong>{{t.contact.info.email}}</strong><a href="mailto:{{site.email}}">{{site.email}}</a></div></div>
+      <div class="info-item"><div class="info-icon" aria-hidden="true">📍</div><div class="info-text"><strong>{{t.contact.info.area}}</strong><span>{{t.contact.info.areaText}}</span></div></div>
     </div>
     <div class="divider"></div>
     <div class="quick-actions">
-      <a href="tel:+13859557472" class="quick-btn call"><span>📞</span> Call (385) 955-7472</a>
-      <a href="https://wa.me/13859557472" target="_blank" class="quick-btn whatsapp"><span>💬</span> Chat on WhatsApp</a>
-      <a href="mailto:info@ormflooring.com" class="quick-btn email"><span>📧</span> Send an Email</a>
+      <a href="{{site.phoneHref}}" class="quick-btn call"><span aria-hidden="true">📞</span> {{t.contact.info.call}}</a>
+      <a href="{{site.whatsapp}}" target="_blank" rel="noopener" class="quick-btn whatsapp"><span aria-hidden="true">💬</span> {{t.contact.info.chat}}</a>
+      <a href="mailto:{{site.email}}" class="quick-btn email"><span aria-hidden="true">📧</span> {{t.contact.info.sendEmail}}</a>
     </div>
     <div class="divider"></div>
     <div class="info-block">
-      <h3>Business Hours</h3>
+      <h2 class="info-title">{{t.contact.hours.title}}</h2>
       <div class="hours-grid">
-        <div class="hours-row"><span>Monday – Friday</span><span>7:00 AM – 7:00 PM</span></div>
-        <div class="hours-row"><span>Saturday</span><span>8:00 AM – 5:00 PM</span></div>
-        <div class="hours-row"><span>Sunday</span><span>By appointment</span></div>
+        <div class="hours-row"><span>{{t.contact.hours.weekdays}}</span><span>7:00 AM – 7:00 PM</span></div>
+        <div class="hours-row"><span>{{t.contact.hours.saturday}}</span><span>8:00 AM – 5:00 PM</span></div>
+        <div class="hours-row"><span>{{t.contact.hours.sunday}}</span><span>{{t.contact.hours.byAppt}}</span></div>
       </div>
     </div>
   </div>
+
   <div class="contact-form-wrap">
-    <h2 class="form-title">Request a Free Estimate</h2>
-    <p class="form-subtitle">Tell us about your project and we'll get back to you within 24 hours.</p>
-    <div class="alert success" id="successAlert" role="status" hidden>✅ <span>Thank you! We'll contact you within 24 hours.</span></div>
-    <div class="alert error" id="errorAlert" role="alert" hidden>⚠️ <span>Something went wrong. Please call (385) 955-7472.</span></div>
+    <h2 class="form-title">{{t.contact.form.title}}</h2>
+    <p class="form-subtitle">{{t.contact.form.sub}}</p>
+    <div class="alert success" id="successAlert" role="status" hidden>✅ <span>{{t.contact.form.success}}</span></div>
+    <div class="alert error" id="errorAlert" role="alert" hidden>⚠️ <span>{{t.contact.form.error}}</span></div>
     <form id="contactForm">
       <div class="form-row">
-        <div class="form-group"><label>First Name *</label><input type="text" name="first_name" placeholder="John" required></div>
-        <div class="form-group"><label>Last Name *</label><input type="text" name="last_name" placeholder="Smith" required></div>
+        <div class="form-group"><label for="c-fname">{{t.contact.form.fname}}</label><input type="text" id="c-fname" name="first_name" autocomplete="given-name" placeholder="John" required></div>
+        <div class="form-group"><label for="c-lname">{{t.contact.form.lname}}</label><input type="text" id="c-lname" name="last_name" autocomplete="family-name" placeholder="Smith" required></div>
       </div>
       <div class="form-row">
-        <div class="form-group"><label>Phone Number *</label><input type="tel" name="phone" placeholder="(435) 000-0000" required></div>
-        <div class="form-group"><label>Email Address</label><input type="email" name="email" placeholder="john@email.com"></div>
+        <div class="form-group"><label for="c-phone">{{t.contact.form.phone}}</label><input type="tel" id="c-phone" name="phone" autocomplete="tel" placeholder="(385) 000-0000" required></div>
+        <div class="form-group"><label for="c-email">{{t.contact.form.email}}</label><input type="email" id="c-email" name="email" autocomplete="email" placeholder="john@email.com"></div>
       </div>
-      <div class="form-group"><label>City / Location *</label><input type="text" name="city" placeholder="St. George, Salt Lake City, Ogden..." required></div>
-      <div class="form-group">
-        <label>Service Needed</label>
+      <div class="form-group"><label for="c-city">{{t.contact.form.city}}</label><input type="text" id="c-city" name="city" autocomplete="address-level2" placeholder="{{t.contact.form.cityPh}}" required></div>
+      <fieldset class="form-group">
+        <legend class="form-legend">{{t.contact.form.service}}</legend>
         <div class="service-checkboxes">
           <label class="checkbox-label"><input type="checkbox" name="service" value="LVP/LVT"> LVP / LVT</label>
-          <label class="checkbox-label"><input type="checkbox" name="service" value="Hardwood"> Hardwood</label>
-          <label class="checkbox-label"><input type="checkbox" name="service" value="Laminate"> Laminate</label>
-          <label class="checkbox-label"><input type="checkbox" name="service" value="Carpet"> Carpet</label>
-          <label class="checkbox-label"><input type="checkbox" name="service" value="Removal"> Removal / Demo</label>
-          <label class="checkbox-label"><input type="checkbox" name="service" value="Not sure"> Not sure yet</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Hardwood"> {{t.contact.form.hardwood}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Laminate"> {{t.contact.form.laminate}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Carpet"> {{t.contact.form.carpet}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Removal"> {{t.contact.form.removal}}</label>
+          <label class="checkbox-label"><input type="checkbox" name="service" value="Not sure"> {{t.contact.form.notSure}}</label>
         </div>
-      </div>
-      <div class="form-group"><label>Additional Details</label><textarea name="message" placeholder="Tell us more about your project..."></textarea></div>
-      <button type="submit" class="submit-btn" id="submitBtn">Send Message →</button>
-      <p class="form-note">🔒 Your information is private and will never be shared.</p>
+      </fieldset>
+      <div class="form-group"><label for="c-message">{{t.contact.form.details}}</label><textarea id="c-message" name="message" placeholder="{{t.contact.form.detailsPh}}"></textarea></div>
+      <button type="submit" class="submit-btn" id="submitBtn">{{t.contact.js.send}}</button>
+      <p class="form-note">{{t.contact.form.privacy}}</p>
     </form>
   </div>
 </div>
+
 <div class="map-strip">
-  <div class="map-strip-text"><h3>We serve all of Utah</h3><p>From Southern Utah to the Wasatch Front — we come to you.</p></div>
-  <div class="service-areas">
-    <span class="area-tag">St. George</span><span class="area-tag">Washington</span><span class="area-tag">Hurricane</span>
-    <span class="area-tag">Cedar City</span><span class="area-tag">Ogden</span><span class="area-tag">West Haven</span>
-    <span class="area-tag">Salt Lake City</span><span class="area-tag">West Jordan</span><span class="area-tag">Herriman</span>
-    <span class="area-tag">Saratoga Springs</span><span class="area-tag">Lehi</span><span class="area-tag">Eagle Mountain</span>
-  </div>
+  <div class="map-strip-text"><h2>{{t.contact.areas.title}}</h2><p>{{t.contact.areas.text}}</p></div>
+  <ul class="service-areas">{{serviceAreaTags}}</ul>
 </div>
