@@ -2,7 +2,7 @@
   "hero": {
     "eyebrow": "Contratista de pisos en Utah",
     "title": "Pisos hermosos, <em>bien instalados.</em>",
-    "sub": "Instalación de madera, LVP, laminado y alfombra para casas y negocios en Utah — con precios honestos, trabajo limpio y un equipo que cuida tu casa como si fuera la suya.",
+    "sub": "Instalación de madera, LVP y laminado para casas y negocios en Utah — con precios honestos, trabajo limpio y un equipo que cuida tu casa como si fuera la suya.",
     "rating": "5.0 en Google",
     "licensed": "Licenciados y asegurados",
     "spanish": "Hablamos español",
@@ -20,8 +20,8 @@
     "lvpText": "Vinil de lujo en tablón y loseta, a prueba de agua — resistente, ideal con mascotas, cocinas y sótanos.",
     "laminate": "Laminado",
     "laminateText": "El look de madera o piedra a un precio accesible, con una superficie resistente a rayones.",
-    "carpet": "Alfombra",
-    "carpetText": "Alfombra suave y cómoda para cuartos, salas, escaleras y espacios comerciales.",
+
+
     "price": "Cotizar →"
   },
   "work": {
@@ -39,7 +39,7 @@
     "s1": "Estimado gratis",
     "s1Text": "Pídelo en línea, por teléfono o WhatsApp. Vemos tu espacio y te damos un precio claro — sin presión y sin cargos escondidos.",
     "s2": "Escoge tu piso",
-    "s2Text": "Te ayudamos a comparar madera, LVP, laminado o alfombra según tu presupuesto y tu estilo de vida.",
+    "s2Text": "Te ayudamos a comparar madera, LVP o laminado según tu presupuesto y tu estilo de vida.",
     "s3": "Instalación profesional",
     "s3Text": "Nuestro equipo prepara el subpiso, instala con cuidado y deja todo limpio.",
     "s4": "Revisión final",
@@ -75,7 +75,7 @@
     "q1": "¿El estimado de verdad es gratis?",
     "a1": "Sí. El estimado es gratis y sin compromiso. Pídelo en línea, llama al (385) 955-7472 o escríbenos por WhatsApp.",
     "q2": "¿Qué tipos de piso instalan?",
-    "a2": "Madera sólida y de ingeniería, vinil de lujo en tablón y loseta (LVP/LVT), laminado y alfombra. También lijamos y renovamos madera existente.",
+    "a2": "Madera sólida y de ingeniería, vinil de lujo en tablón y loseta (LVP/LVT) y laminado. También lijamos y renovamos madera existente.",
     "q3": "¿Trabajan en casas y negocios?",
     "a3": "En ambos — proyectos residenciales de cualquier tamaño y espacios comerciales.",
     "q4": "¿Tienen licencia y seguro?",
@@ -89,6 +89,6 @@
   },
   "meta": {
     "title": "ORM Flooring & Services LLC | Instalación de pisos de madera, LVP y laminado en Utah",
-    "description": "Contratista de pisos con licencia y seguro en Utah. Instalación y refinishing de madera, LVP/LVT, laminado y alfombra para casas y negocios. Estimados gratis. Llama al (385) 955-7472."
+    "description": "Contratista de pisos con licencia y seguro en Utah. Instalación y refinishing de madera, LVP/LVT y laminado para casas y negocios. Estimados gratis. Llama al (385) 955-7472."
   }
 }

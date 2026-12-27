@@ -12,7 +12,7 @@
     "success": "Thank you! We'll contact you within 24 hours.", "error": "Something went wrong. Please call (385) 955-7472.",
     "fname": "First Name *", "lname": "Last Name *", "phone": "Phone Number *", "email": "Email Address",
     "city": "City / Location *", "cityPh": "St. George, Salt Lake City, Ogden...",
-    "service": "Service Needed", "laminate": "Laminate", "hardwood": "Hardwood", "carpet": "Carpet", "removal": "Removal / Demo", "notSure": "Not sure yet",
+    "service": "Service Needed", "laminate": "Laminate", "hardwood": "Hardwood", "removal": "Removal / Demo", "notSure": "Not sure yet",
     "details": "Additional Details", "detailsPh": "Tell us more about your project...",
     "privacy": "🔒 Your information is private and will never be shared."
   },

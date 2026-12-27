@@ -169,7 +169,7 @@ function img(src, width) {
 }
 
 // ─── BLOQUES GENERADOS ───
-const GALLERY_CATEGORIES = ['lvp', 'hardwood', 'laminate', 'carpet'];
+const GALLERY_CATEGORIES = ['lvp', 'hardwood', 'laminate'];
 
 function loadGallery() {
   const { photos } = readJSON(path.join(SRC, 'data/gallery.json'));

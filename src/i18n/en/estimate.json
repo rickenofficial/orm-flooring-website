@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Free Estimate — ORM Flooring & Services LLC",
-    "description": "Request a free flooring estimate from ORM Flooring & Services LLC. Hardwood, LVP, laminate and carpet installation across Utah."
+    "description": "Request a free flooring estimate from ORM Flooring & Services LLC. Hardwood, LVP and laminate installation across Utah."
   },
   "header": {
     "eyebrow": "100% Free — No Obligation",
@@ -28,11 +28,11 @@
     "lvp": "LVP / Luxury Vinyl Plank", "lvpHint": "Waterproof, modern, durable",
     "hardwood": "Hardwood", "hardwoodHint": "Classic solid or engineered wood",
     "laminate": "Laminate", "laminateHint": "Affordable wood-look option",
-    "carpet": "Carpet", "carpetHint": "Bedrooms, stairs, living areas",
+
     "removal": "Floor Removal / Demo", "removalHint": "Remove existing flooring first",
     "notSure": "Not sure yet", "notSureHint": "We'll help you choose",
     "current": "Current Flooring (what's there now?)", "selectCurrent": "Select current flooring",
-    "cCarpet": "Carpet", "cHardwood": "Hardwood", "cTile": "Tile / Ceramic", "cVinyl": "Vinyl / LVP", "cConcrete": "Concrete / Subfloor", "cLaminate": "Laminate", "cMixed": "Mixed / Multiple", "cNotSure": "Not sure",
+    "cHardwood": "Hardwood", "cTile": "Tile / Ceramic", "cVinyl": "Vinyl / LVP", "cConcrete": "Concrete / Subfloor", "cLaminate": "Laminate", "cMixed": "Mixed / Multiple", "cNotSure": "Not sure",
     "timeline": "When do you want to start?", "selectTimeline": "Select timeline",
     "tAsap": "As soon as possible", "t2w": "Within 2 weeks", "t1m": "Within 1 month", "t3m": "1–3 months", "tQuotes": "Just getting quotes"
   },

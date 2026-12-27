@@ -256,7 +256,7 @@ addRoom();
 
 // Preseleccionar servicio desde la URL: /estimate.html?service=hardwood
 (function preselectService() {
-  const map = { hardwood: 'Hardwood', lvp: 'LVP / Luxury Vinyl Plank', laminate: 'Laminate', carpet: 'Carpet' };
+  const map = { hardwood: 'Hardwood', lvp: 'LVP / Luxury Vinyl Plank', laminate: 'Laminate' };
   const wanted = map[new URLSearchParams(location.search).get('service')];
   const cb = wanted && document.querySelector(`.service-option input[value="${wanted}"]`);
   if (cb && !cb.checked) {

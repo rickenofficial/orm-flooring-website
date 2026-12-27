@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Estimado gratis — ORM Flooring & Services LLC",
-    "description": "Pide un estimado gratis a ORM Flooring & Services LLC. Instalación de madera, LVP, laminado y alfombra en todo Utah."
+    "description": "Pide un estimado gratis a ORM Flooring & Services LLC. Instalación de madera, LVP y laminado en todo Utah."
   },
   "header": {
     "eyebrow": "100% gratis — sin compromiso",
@@ -28,11 +28,11 @@
     "lvp": "LVP / Vinil de lujo", "lvpHint": "A prueba de agua, moderno y resistente",
     "hardwood": "Madera (Hardwood)", "hardwoodHint": "Madera sólida o de ingeniería",
     "laminate": "Laminado", "laminateHint": "Look de madera a buen precio",
-    "carpet": "Alfombra", "carpetHint": "Cuartos, escaleras, salas",
+
     "removal": "Quitar piso viejo / Demolición", "removalHint": "Retirar el piso actual primero",
     "notSure": "Todavía no sé", "notSureHint": "Te ayudamos a escoger",
     "current": "Piso actual (¿qué hay ahora?)", "selectCurrent": "Selecciona el piso actual",
-    "cCarpet": "Alfombra", "cHardwood": "Madera", "cTile": "Cerámica / Loseta", "cVinyl": "Vinil / LVP", "cConcrete": "Concreto / Subpiso", "cLaminate": "Laminado", "cMixed": "Varios tipos", "cNotSure": "No sé",
+    "cHardwood": "Madera", "cTile": "Cerámica / Loseta", "cVinyl": "Vinil / LVP", "cConcrete": "Concreto / Subpiso", "cLaminate": "Laminado", "cMixed": "Varios tipos", "cNotSure": "No sé",
     "timeline": "¿Cuándo quieres empezar?", "selectTimeline": "Selecciona una fecha",
     "tAsap": "Lo antes posible", "t2w": "En 2 semanas", "t1m": "En 1 mes", "t3m": "En 1 a 3 meses", "tQuotes": "Solo estoy cotizando"
   },
